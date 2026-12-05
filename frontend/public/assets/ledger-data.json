@@ -1,7 +1,7 @@
 [
   {
     "groupName": "_META_DATA_",
-    "lastSync": "2026-12-04T14:46:33.776Z",
+    "lastSync": "2026-12-05T14:22:15.262Z",
     "ledgers": []
   },
   {
@@ -10,7 +10,7 @@
       {
         "ledgerName": "Profit & Loss A/c",
         "openingBalance": 11242739.04,
-        "closingBalance": 10710850.73,
+        "closingBalance": 10712470.5,
         "entries": [],
         "partyType": "wholesaler",
         "creditStatus": "normal",
@@ -37,7 +37,7 @@
       {
         "ledgerName": "AYAPA FOOWEAR, MAKUVA",
         "openingBalance": 0,
-        "closingBalance": -21601,
+        "closingBalance": -16601,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -276,13 +276,20 @@
             "type": "Receipt",
             "amount": 5000,
             "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1370,
+            "type": "Receipt",
+            "amount": 5000,
+            "drCr": "Cr"
           }
         ]
       },
       {
         "ledgerName": "DELIGHT FOOTWEAR, VIZIANAGARAM",
         "openingBalance": -345385,
-        "closingBalance": -583856,
+        "closingBalance": -686379,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -507,6 +514,13 @@
             "type": "Receipt",
             "amount": 20000,
             "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1651/26-27",
+            "type": "Tax Invoice",
+            "amount": 102523,
+            "drCr": "Dr"
           }
         ],
         "partyType": "wholesaler",
@@ -857,7 +871,7 @@
       {
         "ledgerName": "JAYA LAXMI FOOTWEAR, MAKKUA",
         "openingBalance": 0,
-        "closingBalance": -8386,
+        "closingBalance": -5936,
         "entries": [
           {
             "date": "17-Apr-26",
@@ -1236,6 +1250,20 @@
             "type": "Journal",
             "amount": 309,
             "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1370,
+            "type": "Receipt",
+            "amount": 10000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1650/26-27",
+            "type": "Tax Invoice",
+            "amount": 7550,
+            "drCr": "Dr"
           }
         ]
       },
@@ -1814,7 +1842,7 @@
       {
         "ledgerName": "P V RAMAKRISHNA,KUNER",
         "openingBalance": -18695,
-        "closingBalance": -12710,
+        "closingBalance": -7710,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -2095,13 +2123,20 @@
             "type": "Receipt",
             "amount": 5000,
             "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1370,
+            "type": "Receipt",
+            "amount": 5000,
+            "drCr": "Cr"
           }
         ]
       },
       {
         "ledgerName": "RAMU FOOTWEAR, SALURU",
         "openingBalance": -31025,
-        "closingBalance": -10021,
+        "closingBalance": -8021,
         "entries": [
           {
             "date": "25-Apr-26",
@@ -2200,13 +2235,20 @@
             "type": "Receipt",
             "amount": 2500,
             "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1370,
+            "type": "Receipt",
+            "amount": 2000,
+            "drCr": "Cr"
           }
         ]
       },
       {
         "ledgerName": "SANTOSHI GENRERAL STORE, KOMARADA",
         "openingBalance": 0,
-        "closingBalance": -12918,
+        "closingBalance": -8918,
         "entries": [
           {
             "date": "5-Jun-26",
@@ -2409,6 +2451,13 @@
             "voucherNo": 1325,
             "type": "Receipt",
             "amount": 3000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1370,
+            "type": "Receipt",
+            "amount": 4000,
             "drCr": "Cr"
           }
         ]
@@ -3005,7 +3054,7 @@
       {
         "ledgerName": "SRI SHARVANI FOOTWEAR , VISAKHAPATNAM",
         "openingBalance": -1597378,
-        "closingBalance": -1435386,
+        "closingBalance": -1480682,
         "entries": [
           {
             "date": "20-Apr-26",
@@ -3223,6 +3272,13 @@
             "type": "Receipt",
             "amount": 300000,
             "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1652/26-27",
+            "type": "Tax Invoice",
+            "amount": 45296,
+            "drCr": "Dr"
           }
         ],
         "partyType": "wholesaler",
@@ -3337,7 +3393,7 @@
       {
         "ledgerName": "TRINATH PANSHOP,JANJABATI",
         "openingBalance": 0,
-        "closingBalance": -6921,
+        "closingBalance": -5921,
         "entries": [
           {
             "date": "23-May-26",
@@ -3435,6 +3491,13 @@
             "voucherNo": 1293,
             "type": "Receipt",
             "amount": 2000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1370,
+            "type": "Receipt",
+            "amount": 1000,
             "drCr": "Cr"
           }
         ]
@@ -18926,7 +18989,7 @@
       {
         "ledgerName": "Cash",
         "openingBalance": -1371998,
-        "closingBalance": -1524293,
+        "closingBalance": -1566893,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -29245,6 +29308,20 @@
             "type": "Receipt",
             "amount": 13200,
             "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1369,
+            "type": "Receipt",
+            "amount": 15600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1370,
+            "type": "Receipt",
+            "amount": 27000,
+            "drCr": "Dr"
           }
         ],
         "partyType": "wholesaler",
@@ -32235,7 +32312,7 @@
       {
         "ledgerName": "CGST@",
         "openingBalance": 2467361.1,
-        "closingBalance": 2911271.72,
+        "closingBalance": 2911316,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -43567,7 +43644,7 @@
             "date": "4-Dec-26",
             "voucherNo": "1648/26-27",
             "type": "Tax Invoice",
-            "amount": 304.52,
+            "amount": 348.8,
             "drCr": "Cr"
           },
           {
@@ -43598,7 +43675,7 @@
       {
         "ledgerName": "IGST",
         "openingBalance": -2922967.52,
-        "closingBalance": -3600909.76,
+        "closingBalance": -3603582.14,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -47339,6 +47416,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "30-Nov-26",
+            "voucherNo": 541,
+            "type": "Purchase",
+            "amount": 980,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 542,
+            "type": "Purchase",
+            "amount": 2040,
+            "drCr": "Dr"
+          },
+          {
             "date": "3-Dec-26",
             "voucherNo": "1640/26-27",
             "type": "Tax Invoice",
@@ -47350,6 +47441,41 @@
             "voucherNo": "1644/26-27",
             "type": "Tax Invoice",
             "amount": 7015.32,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 543,
+            "type": "Purchase",
+            "amount": 4882.04,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 544,
+            "type": "Purchase",
+            "amount": 2156.96,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1650/26-27",
+            "type": "Tax Invoice",
+            "amount": 347.62,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1651/26-27",
+            "type": "Tax Invoice",
+            "amount": 4882.04,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1652/26-27",
+            "type": "Tax Invoice",
+            "amount": 2156.96,
             "drCr": "Cr"
           }
         ],
@@ -47373,7 +47499,7 @@
       {
         "ledgerName": "SGST @",
         "openingBalance": 2468362.35,
-        "closingBalance": 2912272.97,
+        "closingBalance": 2912317.25,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -58705,7 +58831,7 @@
             "date": "4-Dec-26",
             "voucherNo": "1648/26-27",
             "type": "Tax Invoice",
-            "amount": 304.52,
+            "amount": 348.8,
             "drCr": "Cr"
           },
           {
@@ -65539,7 +65665,7 @@
       {
         "ledgerName": "PACKING & TRANSPORTATING EXPENSES",
         "openingBalance": 0,
-        "closingBalance": 145400,
+        "closingBalance": 145650,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -68438,6 +68564,13 @@
             "type": "Tax Invoice",
             "amount": 400,
             "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1650/26-27",
+            "type": "Tax Invoice",
+            "amount": 250,
+            "drCr": "Cr"
           }
         ]
       },
@@ -68678,7 +68811,7 @@
       {
         "ledgerName": "ROUND OFF-SALE",
         "openingBalance": 0,
-        "closingBalance": -3.4,
+        "closingBalance": -3.5,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -80796,6 +80929,27 @@
             "type": "Tax Invoice",
             "amount": 0.33,
             "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1650/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.14,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1651/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.14,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": "1652/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.1,
+            "drCr": "Dr"
           }
         ]
       },
@@ -103241,13 +103395,13 @@
       {
         "ledgerName": "PURCHASE@GST",
         "openingBalance": 0,
-        "closingBalance": -37460414.56,
+        "closingBalance": -37661594.52,
         "entries": []
       },
       {
         "ledgerName": "ROUND OFF",
         "openingBalance": 0,
-        "closingBalance": 1.89,
+        "closingBalance": 1.85,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -106209,6 +106363,34 @@
             "type": "Purchase",
             "amount": 0,
             "drCr": "Cr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 541,
+            "type": "Purchase",
+            "amount": 0,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 542,
+            "type": "Purchase",
+            "amount": 0,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 543,
+            "type": "Purchase",
+            "amount": 0.14,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 544,
+            "type": "Purchase",
+            "amount": 0.1,
+            "drCr": "Cr"
           }
         ]
       }
@@ -106380,7 +106562,7 @@
       {
         "ledgerName": "BISWANATH BEHERA, RAYAGADA",
         "openingBalance": -79326,
-        "closingBalance": -116457,
+        "closingBalance": -111457,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -108005,6 +108187,13 @@
             "type": "Receipt",
             "amount": 5000,
             "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1369,
+            "type": "Receipt",
+            "amount": 5000,
+            "drCr": "Cr"
           }
         ]
       },
@@ -108029,7 +108218,7 @@
       {
         "ledgerName": "DAMBURU, RAYAGADA",
         "openingBalance": -116581,
-        "closingBalance": -182312,
+        "closingBalance": -176172,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -110198,8 +110387,15 @@
             "date": "4-Dec-26",
             "voucherNo": "1648/26-27",
             "type": "Tax Invoice",
-            "amount": 12790,
+            "amount": 14650,
             "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1369,
+            "type": "Receipt",
+            "amount": 8000,
+            "drCr": "Cr"
           }
         ]
       },
@@ -114102,7 +114298,7 @@
       {
         "ledgerName": "JANVI COLLECTION, RAYAGADA",
         "openingBalance": -27832,
-        "closingBalance": -16436,
+        "closingBalance": -15936,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -114758,6 +114954,13 @@
           {
             "date": "2-Dec-26",
             "voucherNo": 1337,
+            "type": "Receipt",
+            "amount": 500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1369,
             "type": "Receipt",
             "amount": 500,
             "drCr": "Cr"
@@ -117342,7 +117545,7 @@
       {
         "ledgerName": "Rajesh Bidika,Tambalabai(Sankar Behera Staff)",
         "openingBalance": 2,
-        "closingBalance": -2064,
+        "closingBalance": 36,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -117574,6 +117777,13 @@
             "type": "Tax Invoice",
             "amount": 2088,
             "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1369,
+            "type": "Receipt",
+            "amount": 2100,
+            "drCr": "Cr"
           }
         ]
       },
@@ -120888,7 +121098,7 @@
       {
         "ledgerName": "SALE@GST",
         "openingBalance": 0,
-        "closingBalance": 41715543.82,
+        "closingBalance": 41865047.74,
         "entries": []
       },
       {
@@ -124670,6 +124880,27 @@
         "entries": []
       },
       {
+        "ledgerName": "AGGARWAL ENTERPRISE",
+        "openingBalance": 0,
+        "closingBalance": 63420,
+        "entries": [
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 541,
+            "type": "Purchase",
+            "amount": 20580,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 542,
+            "type": "Purchase",
+            "amount": 42840,
+            "drCr": "Cr"
+          }
+        ]
+      },
+      {
         "ledgerName": "Ajit Enterprises",
         "openingBalance": 0,
         "closingBalance": 0,
@@ -128197,7 +128428,7 @@
       {
         "ledgerName": "SWASTIK FOOTCARE",
         "openingBalance": 3812164,
-        "closingBalance": 2677272,
+        "closingBalance": 2825091,
         "entries": [
           {
             "date": "10-Apr-26",
@@ -128793,6 +129024,20 @@
             "type": "Payment",
             "amount": 131832,
             "drCr": "Dr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 543,
+            "type": "Purchase",
+            "amount": 102523,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 544,
+            "type": "Purchase",
+            "amount": 45296,
+            "drCr": "Cr"
           }
         ]
       },
