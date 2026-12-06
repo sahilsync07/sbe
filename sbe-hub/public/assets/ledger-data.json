@@ -1,7 +1,7 @@
 [
   {
     "groupName": "_META_DATA_",
-    "lastSync": "2026-12-05T14:22:15.262Z",
+    "lastSync": "2026-12-06T07:43:52.509Z",
     "ledgers": []
   },
   {
@@ -10,7 +10,7 @@
       {
         "ledgerName": "Profit & Loss A/c",
         "openingBalance": 11242739.04,
-        "closingBalance": 10712470.5,
+        "closingBalance": 10649455.4,
         "entries": [],
         "partyType": "wholesaler",
         "creditStatus": "normal",
@@ -669,7 +669,7 @@
       {
         "ledgerName": "GANTA SATYAM NAIDU, KOMARADA",
         "openingBalance": 0,
-        "closingBalance": -8726,
+        "closingBalance": -4726,
         "entries": [
           {
             "date": "23-May-26",
@@ -753,6 +753,13 @@
             "voucherNo": 1253,
             "type": "Receipt",
             "amount": 7000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1372,
+            "type": "Receipt",
+            "amount": 4000,
             "drCr": "Cr"
           }
         ]
@@ -1619,7 +1626,7 @@
       {
         "ledgerName": "P.Ravi , Kereda",
         "openingBalance": 0,
-        "closingBalance": -7647,
+        "closingBalance": -3647,
         "entries": [
           {
             "date": "22-May-26",
@@ -1827,6 +1834,13 @@
           {
             "date": "27-Nov-26",
             "voucherNo": 1339,
+            "type": "Receipt",
+            "amount": 4000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1371,
             "type": "Receipt",
             "amount": 4000,
             "drCr": "Cr"
@@ -7917,7 +7931,7 @@
       {
         "ledgerName": "HERO FINCORP LTD",
         "openingBalance": 1206598.77,
-        "closingBalance": 3329779.91,
+        "closingBalance": 3079779.91,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -9234,6 +9248,13 @@
             "type": "Payment",
             "amount": 600000,
             "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1191,
+            "type": "Payment",
+            "amount": 250000,
+            "drCr": "Dr"
           }
         ],
         "partyType": "wholesaler",
@@ -9294,7 +9315,7 @@
       {
         "ledgerName": "SBI(ADB)-CC A/C",
         "openingBalance": 4842495.93,
-        "closingBalance": 3559343.29,
+        "closingBalance": 3822563.29,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -18913,6 +18934,34 @@
             "type": "Receipt",
             "amount": 15000,
             "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1371,
+            "type": "Receipt",
+            "amount": 4000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1372,
+            "type": "Receipt",
+            "amount": 4000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1191,
+            "type": "Payment",
+            "amount": 250000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1192,
+            "type": "Payment",
+            "amount": 21220,
+            "drCr": "Cr"
           }
         ],
         "partyType": "wholesaler",
@@ -18989,7 +19038,7 @@
       {
         "ledgerName": "Cash",
         "openingBalance": -1371998,
-        "closingBalance": -1566893,
+        "closingBalance": -1502833,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -24788,6 +24837,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "3-Aug-26",
+            "voucherNo": 1193,
+            "type": "Payment",
+            "amount": 920,
+            "drCr": "Cr"
+          },
+          {
             "date": "4-Aug-26",
             "voucherNo": 640,
             "type": "Receipt",
@@ -24848,6 +24904,13 @@
             "voucherNo": 1131,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Aug-26",
+            "voucherNo": 1194,
+            "type": "Payment",
+            "amount": 1040,
             "drCr": "Cr"
           },
           {
@@ -24988,6 +25051,13 @@
             "voucherNo": 1133,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1195,
+            "type": "Payment",
+            "amount": 5600,
             "drCr": "Cr"
           },
           {
@@ -25156,6 +25226,13 @@
             "voucherNo": 1136,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1196,
+            "type": "Payment",
+            "amount": 100,
             "drCr": "Cr"
           },
           {
@@ -25348,6 +25425,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "13-Aug-26",
+            "voucherNo": 1197,
+            "type": "Payment",
+            "amount": 4800,
+            "drCr": "Cr"
+          },
+          {
             "date": "14-Aug-26",
             "voucherNo": 692,
             "type": "Receipt",
@@ -25373,6 +25457,13 @@
             "voucherNo": 1141,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1199,
+            "type": "Payment",
+            "amount": 420,
             "drCr": "Cr"
           },
           {
@@ -25415,6 +25506,13 @@
             "voucherNo": 1142,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "15-Aug-26",
+            "voucherNo": 1198,
+            "type": "Payment",
+            "amount": 420,
             "drCr": "Cr"
           },
           {
@@ -25537,6 +25635,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "18-Aug-26",
+            "voucherNo": 1201,
+            "type": "Payment",
+            "amount": 9800,
+            "drCr": "Cr"
+          },
+          {
             "date": "19-Aug-26",
             "voucherNo": 712,
             "type": "Receipt",
@@ -25569,6 +25674,20 @@
             "voucherNo": 1146,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "19-Aug-26",
+            "voucherNo": 1200,
+            "type": "Payment",
+            "amount": 9800,
+            "drCr": "Cr"
+          },
+          {
+            "date": "19-Aug-26",
+            "voucherNo": 1202,
+            "type": "Payment",
+            "amount": 9800,
             "drCr": "Cr"
           },
           {
@@ -25694,7 +25813,7 @@
             "date": "23-Aug-26",
             "voucherNo": 714,
             "type": "Payment",
-            "amount": 600,
+            "amount": 6000,
             "drCr": "Cr"
           },
           {
@@ -25863,6 +25982,27 @@
             "voucherNo": 1152,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1203,
+            "type": "Payment",
+            "amount": 5320,
+            "drCr": "Cr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1204,
+            "type": "Payment",
+            "amount": 5320,
+            "drCr": "Cr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1205,
+            "type": "Payment",
+            "amount": 5320,
             "drCr": "Cr"
           },
           {
@@ -29768,7 +29908,7 @@
       {
         "ledgerName": "Transport Charges(Services)",
         "openingBalance": -1551231,
-        "closingBalance": -1822995,
+        "closingBalance": -1826161,
         "entries": [
           {
             "date": "20-Apr-26",
@@ -30447,6 +30587,20 @@
             "voucherNo": 523,
             "type": "Purchase",
             "amount": 3250,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 543,
+            "type": "Purchase",
+            "amount": 2366,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 544,
+            "type": "Purchase",
+            "amount": 800,
             "drCr": "Dr"
           }
         ],
@@ -32312,7 +32466,7 @@
       {
         "ledgerName": "CGST@",
         "openingBalance": 2467361.1,
-        "closingBalance": 2911316,
+        "closingBalance": 2911484.33,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -43652,6 +43806,20 @@
             "voucherNo": "1649/26-27",
             "type": "Tax Invoice",
             "amount": 967.06,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1653/26-27",
+            "type": "Tax Invoice",
+            "amount": 84.34,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1654/26-27",
+            "type": "Tax Invoice",
+            "amount": 83.99,
             "drCr": "Cr"
           }
         ],
@@ -47445,14 +47613,14 @@
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 543,
+            "voucherNo": 545,
             "type": "Purchase",
             "amount": 4882.04,
             "drCr": "Dr"
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 544,
+            "voucherNo": 546,
             "type": "Purchase",
             "amount": 2156.96,
             "drCr": "Dr"
@@ -47499,7 +47667,7 @@
       {
         "ledgerName": "SGST @",
         "openingBalance": 2468362.35,
-        "closingBalance": 2912317.25,
+        "closingBalance": 2912485.58,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -58839,6 +59007,20 @@
             "voucherNo": "1649/26-27",
             "type": "Tax Invoice",
             "amount": 967.06,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1653/26-27",
+            "type": "Tax Invoice",
+            "amount": 84.34,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1654/26-27",
+            "type": "Tax Invoice",
+            "amount": 83.99,
             "drCr": "Cr"
           }
         ],
@@ -63630,7 +63812,7 @@
       {
         "ledgerName": "Fuel Expenses",
         "openingBalance": 0,
-        "closingBalance": -98295,
+        "closingBalance": -116255,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -63766,6 +63948,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "13-Aug-26",
+            "voucherNo": 1197,
+            "type": "Payment",
+            "amount": 2000,
+            "drCr": "Dr"
+          },
+          {
             "date": "18-Aug-26",
             "voucherNo": 706,
             "type": "Payment",
@@ -63773,8 +63962,50 @@
             "drCr": "Dr"
           },
           {
+            "date": "18-Aug-26",
+            "voucherNo": 1201,
+            "type": "Payment",
+            "amount": 3000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Aug-26",
+            "voucherNo": 1200,
+            "type": "Payment",
+            "amount": 3000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Aug-26",
+            "voucherNo": 1202,
+            "type": "Payment",
+            "amount": 3000,
+            "drCr": "Dr"
+          },
+          {
             "date": "26-Aug-26",
             "voucherNo": 734,
+            "type": "Payment",
+            "amount": 2320,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1203,
+            "type": "Payment",
+            "amount": 2320,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1204,
+            "type": "Payment",
+            "amount": 2320,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1205,
             "type": "Payment",
             "amount": 2320,
             "drCr": "Dr"
@@ -64981,7 +65212,7 @@
       {
         "ledgerName": "Miscellaneous Expenses",
         "openingBalance": 0,
-        "closingBalance": -82380,
+        "closingBalance": -82820,
         "entries": [
           {
             "date": "10-Apr-26",
@@ -65278,6 +65509,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "4-Aug-26",
+            "voucherNo": 1194,
+            "type": "Payment",
+            "amount": 240,
+            "drCr": "Dr"
+          },
+          {
             "date": "7-Aug-26",
             "voucherNo": 672,
             "type": "Payment",
@@ -65287,6 +65525,20 @@
           {
             "date": "14-Aug-26",
             "voucherNo": 690,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1199,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Aug-26",
+            "voucherNo": 1198,
             "type": "Payment",
             "amount": 100,
             "drCr": "Dr"
@@ -68811,7 +69063,7 @@
       {
         "ledgerName": "ROUND OFF-SALE",
         "openingBalance": 0,
-        "closingBalance": -3.5,
+        "closingBalance": -3.38,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -80950,6 +81202,20 @@
             "type": "Tax Invoice",
             "amount": 0.1,
             "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1653/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.35,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1654/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.47,
+            "drCr": "Cr"
           }
         ]
       },
@@ -81979,7 +82245,7 @@
       {
         "ledgerName": "TRANSPORT EXPENSES",
         "openingBalance": 0,
-        "closingBalance": -192613,
+        "closingBalance": -193773,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -82773,6 +83039,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "3-Aug-26",
+            "voucherNo": 1193,
+            "type": "Payment",
+            "amount": 220,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Aug-26",
+            "voucherNo": 1194,
+            "type": "Payment",
+            "amount": 700,
+            "drCr": "Dr"
+          },
+          {
             "date": "5-Aug-26",
             "voucherNo": 667,
             "type": "Payment",
@@ -82810,6 +83090,20 @@
           {
             "date": "14-Aug-26",
             "voucherNo": 690,
+            "type": "Payment",
+            "amount": 120,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1199,
+            "type": "Payment",
+            "amount": 120,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Aug-26",
+            "voucherNo": 1198,
             "type": "Payment",
             "amount": 120,
             "drCr": "Dr"
@@ -89045,7 +89339,7 @@
       {
         "ledgerName": "S.K.RAUTARAY, ANTAMADA",
         "openingBalance": -29573,
-        "closingBalance": -15668,
+        "closingBalance": -19196,
         "entries": [
           {
             "date": "13-Apr-26",
@@ -89214,6 +89508,13 @@
             "type": "Receipt",
             "amount": 4000,
             "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1654/26-27",
+            "type": "Tax Invoice",
+            "amount": 3528,
+            "drCr": "Dr"
           }
         ]
       },
@@ -99244,7 +99545,7 @@
       {
         "ledgerName": "TEA,SNACKS & WATER EXPENSES",
         "openingBalance": 0,
-        "closingBalance": -32690,
+        "closingBalance": -33390,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -100178,10 +100479,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "3-Aug-26",
+            "voucherNo": 1193,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
             "date": "4-Aug-26",
             "voucherNo": 661,
             "type": "Payment",
             "amount": 60,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Aug-26",
+            "voucherNo": 1194,
+            "type": "Payment",
+            "amount": 100,
             "drCr": "Dr"
           },
           {
@@ -100220,6 +100535,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "9-Aug-26",
+            "voucherNo": 1196,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
             "date": "10-Aug-26",
             "voucherNo": 680,
             "type": "Payment",
@@ -100255,10 +100577,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "14-Aug-26",
+            "voucherNo": 1199,
+            "type": "Payment",
+            "amount": 200,
+            "drCr": "Dr"
+          },
+          {
             "date": "15-Aug-26",
             "voucherNo": 700,
             "type": "Payment",
             "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Aug-26",
+            "voucherNo": 1198,
+            "type": "Payment",
+            "amount": 200,
             "drCr": "Dr"
           },
           {
@@ -101014,7 +101350,7 @@
       {
         "ledgerName": "TRAVELLING EXPENSES",
         "openingBalance": 0,
-        "closingBalance": -259373.75,
+        "closingBalance": -303173.75,
         "entries": [
           {
             "date": "7-Apr-26",
@@ -101493,6 +101829,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "3-Aug-26",
+            "voucherNo": 1193,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "4-Aug-26",
             "voucherNo": 663,
             "type": "Payment",
@@ -101502,6 +101845,13 @@
           {
             "date": "5-Aug-26",
             "voucherNo": 658,
+            "type": "Payment",
+            "amount": 5600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1195,
             "type": "Payment",
             "amount": 5600,
             "drCr": "Dr"
@@ -101542,6 +101892,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "13-Aug-26",
+            "voucherNo": 1197,
+            "type": "Payment",
+            "amount": 2800,
+            "drCr": "Dr"
+          },
+          {
             "date": "16-Aug-26",
             "voucherNo": 695,
             "type": "Payment",
@@ -101558,6 +101915,27 @@
           {
             "date": "18-Aug-26",
             "voucherNo": 706,
+            "type": "Payment",
+            "amount": 6800,
+            "drCr": "Dr"
+          },
+          {
+            "date": "18-Aug-26",
+            "voucherNo": 1201,
+            "type": "Payment",
+            "amount": 6800,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Aug-26",
+            "voucherNo": 1200,
+            "type": "Payment",
+            "amount": 6800,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Aug-26",
+            "voucherNo": 1202,
             "type": "Payment",
             "amount": 6800,
             "drCr": "Dr"
@@ -101580,7 +101958,7 @@
             "date": "23-Aug-26",
             "voucherNo": 714,
             "type": "Payment",
-            "amount": 600,
+            "amount": 6000,
             "drCr": "Dr"
           },
           {
@@ -101593,6 +101971,27 @@
           {
             "date": "26-Aug-26",
             "voucherNo": 734,
+            "type": "Payment",
+            "amount": 3000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1203,
+            "type": "Payment",
+            "amount": 3000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1204,
+            "type": "Payment",
+            "amount": 3000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Aug-26",
+            "voucherNo": 1205,
             "type": "Payment",
             "amount": 3000,
             "drCr": "Dr"
@@ -106380,14 +106779,14 @@
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 543,
+            "voucherNo": 545,
             "type": "Purchase",
             "amount": 0.14,
             "drCr": "Dr"
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 544,
+            "voucherNo": 546,
             "type": "Purchase",
             "amount": 0.1,
             "drCr": "Cr"
@@ -112034,7 +112433,7 @@
       {
         "ledgerName": "Fashion F/w, TCR, Rayagada",
         "openingBalance": -9581,
-        "closingBalance": -34610,
+        "closingBalance": -38152,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -112265,6 +112664,13 @@
             "voucherNo": "1616/26-27",
             "type": "Tax Invoice",
             "amount": 13892,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1653/26-27",
+            "type": "Tax Invoice",
+            "amount": 3542,
             "drCr": "Dr"
           }
         ]
@@ -121098,7 +121504,7 @@
       {
         "ledgerName": "SALE@GST",
         "openingBalance": 0,
-        "closingBalance": 41865047.74,
+        "closingBalance": 41871780.96,
         "entries": []
       },
       {
@@ -123919,7 +124325,7 @@
       {
         "ledgerName": "SAHIL KUMAR",
         "openingBalance": 1075454,
-        "closingBalance": 884474,
+        "closingBalance": 863254,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -123980,6 +124386,13 @@
           {
             "date": "2-Nov-26",
             "voucherNo": 1014,
+            "type": "Payment",
+            "amount": 21220,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1192,
             "type": "Payment",
             "amount": 21220,
             "drCr": "Dr"
@@ -124915,7 +125328,7 @@
       {
         "ledgerName": "A R C Limited",
         "openingBalance": 24273,
-        "closingBalance": 15918,
+        "closingBalance": 19084,
         "entries": [
           {
             "date": "12-Apr-26",
@@ -125692,6 +126105,20 @@
             "voucherNo": 523,
             "type": "Purchase",
             "amount": 3250,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 543,
+            "type": "Purchase",
+            "amount": 2366,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 544,
+            "type": "Purchase",
+            "amount": 800,
             "drCr": "Cr"
           }
         ]
@@ -129027,14 +129454,14 @@
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 543,
+            "voucherNo": 545,
             "type": "Purchase",
             "amount": 102523,
             "drCr": "Cr"
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 544,
+            "voucherNo": 546,
             "type": "Purchase",
             "amount": 45296,
             "drCr": "Cr"
