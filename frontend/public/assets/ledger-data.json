@@ -1,7 +1,7 @@
 [
   {
     "groupName": "_META_DATA_",
-    "lastSync": "2026-12-06T07:43:52.509Z",
+    "lastSync": "2026-12-08T06:40:10.702Z",
     "ledgers": []
   },
   {
@@ -10,7 +10,7 @@
       {
         "ledgerName": "Profit & Loss A/c",
         "openingBalance": 11242739.04,
-        "closingBalance": 10649455.4,
+        "closingBalance": 9286826.12,
         "entries": [],
         "partyType": "wholesaler",
         "creditStatus": "normal",
@@ -4042,7 +4042,7 @@
       {
         "ledgerName": "APPA RAO, GOVINDPALI",
         "openingBalance": 6623,
-        "closingBalance": 0,
+        "closingBalance": -9900,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -4120,6 +4120,13 @@
             "type": "Journal",
             "amount": 1100,
             "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1656/26-27",
+            "type": "Tax Invoice",
+            "amount": 9900,
+            "drCr": "Dr"
           }
         ]
       },
@@ -14407,6 +14414,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "17-Aug-26",
+            "voucherNo": 135,
+            "type": "Contra",
+            "amount": 78000,
+            "drCr": "Dr"
+          },
+          {
             "date": "18-Aug-26",
             "voucherNo": 698,
             "type": "Payment",
@@ -14792,6 +14806,41 @@
             "drCr": "Cr"
           },
           {
+            "date": "31-Aug-26",
+            "voucherNo": 127,
+            "type": "Contra",
+            "amount": 54700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 144,
+            "type": "Contra",
+            "amount": 55000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 145,
+            "type": "Contra",
+            "amount": 73500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 128,
+            "type": "Contra",
+            "amount": 77000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 131,
+            "type": "Contra",
+            "amount": 54000,
+            "drCr": "Dr"
+          },
+          {
             "date": "1-Sep-26",
             "voucherNo": 753,
             "type": "Payment",
@@ -14810,13 +14859,6 @@
             "voucherNo": 776,
             "type": "Receipt",
             "amount": 50000,
-            "drCr": "Dr"
-          },
-          {
-            "date": "1-Sep-26",
-            "voucherNo": 144,
-            "type": "Contra",
-            "amount": 55000,
             "drCr": "Dr"
           },
           {
@@ -14860,13 +14902,6 @@
             "type": "Payment",
             "amount": 24682,
             "drCr": "Cr"
-          },
-          {
-            "date": "3-Sep-26",
-            "voucherNo": 145,
-            "type": "Contra",
-            "amount": 73500,
-            "drCr": "Dr"
           },
           {
             "date": "4-Sep-26",
@@ -14957,20 +14992,6 @@
             "voucherNo": 810,
             "type": "Receipt",
             "amount": 8900,
-            "drCr": "Dr"
-          },
-          {
-            "date": "7-Sep-26",
-            "voucherNo": 127,
-            "type": "Contra",
-            "amount": 54700,
-            "drCr": "Dr"
-          },
-          {
-            "date": "7-Sep-26",
-            "voucherNo": 128,
-            "type": "Contra",
-            "amount": 77000,
             "drCr": "Dr"
           },
           {
@@ -15409,13 +15430,6 @@
           },
           {
             "date": "16-Sep-26",
-            "voucherNo": 131,
-            "type": "Contra",
-            "amount": 54000,
-            "drCr": "Dr"
-          },
-          {
-            "date": "16-Sep-26",
             "voucherNo": 810,
             "type": "Payment",
             "amount": 59,
@@ -15454,13 +15468,6 @@
             "voucherNo": 872,
             "type": "Receipt",
             "amount": 5814,
-            "drCr": "Dr"
-          },
-          {
-            "date": "17-Sep-26",
-            "voucherNo": 135,
-            "type": "Contra",
-            "amount": 78000,
             "drCr": "Dr"
           },
           {
@@ -16087,6 +16094,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "30-Sep-26",
+            "voucherNo": 146,
+            "type": "Contra",
+            "amount": 78000,
+            "drCr": "Dr"
+          },
+          {
             "date": "1-Oct-26",
             "voucherNo": 860,
             "type": "Payment",
@@ -16266,13 +16280,6 @@
             "voucherNo": 991,
             "type": "Receipt",
             "amount": 10000,
-            "drCr": "Dr"
-          },
-          {
-            "date": "6-Oct-26",
-            "voucherNo": 146,
-            "type": "Contra",
-            "amount": 78000,
             "drCr": "Dr"
           },
           {
@@ -17452,6 +17459,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "30-Oct-26",
+            "voucherNo": 163,
+            "type": "Contra",
+            "amount": 108300,
+            "drCr": "Dr"
+          },
+          {
             "date": "31-Oct-26",
             "voucherNo": 1147,
             "type": "Receipt",
@@ -17554,13 +17568,6 @@
             "voucherNo": 1168,
             "type": "Receipt",
             "amount": 5000,
-            "drCr": "Dr"
-          },
-          {
-            "date": "2-Nov-26",
-            "voucherNo": 163,
-            "type": "Contra",
-            "amount": 108300,
             "drCr": "Dr"
           },
           {
@@ -19038,7 +19045,7 @@
       {
         "ledgerName": "Cash",
         "openingBalance": -1371998,
-        "closingBalance": -1502833,
+        "closingBalance": -77845,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -24774,6 +24781,34 @@
             "drCr": "Cr"
           },
           {
+            "date": "1-Aug-26",
+            "voucherNo": 1206,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Aug-26",
+            "voucherNo": 1207,
+            "type": "Payment",
+            "amount": 160,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Aug-26",
+            "voucherNo": 1219,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Aug-26",
+            "voucherNo": 1230,
+            "type": "Payment",
+            "amount": 1710,
+            "drCr": "Cr"
+          },
+          {
             "date": "2-Aug-26",
             "voucherNo": 654,
             "type": "Payment",
@@ -24792,6 +24827,34 @@
             "voucherNo": 1129,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1208,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1231,
+            "type": "Payment",
+            "amount": 1710,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1237,
+            "type": "Payment",
+            "amount": 1040,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1238,
+            "type": "Payment",
+            "amount": 810,
             "drCr": "Cr"
           },
           {
@@ -24844,6 +24907,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "3-Aug-26",
+            "voucherNo": 1209,
+            "type": "Payment",
+            "amount": 810,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Aug-26",
+            "voucherNo": 1239,
+            "type": "Payment",
+            "amount": 4060,
+            "drCr": "Cr"
+          },
+          {
             "date": "4-Aug-26",
             "voucherNo": 640,
             "type": "Receipt",
@@ -24889,7 +24966,7 @@
             "date": "4-Aug-26",
             "voucherNo": 663,
             "type": "Payment",
-            "amount": 600,
+            "amount": 6000,
             "drCr": "Cr"
           },
           {
@@ -24911,6 +24988,20 @@
             "voucherNo": 1194,
             "type": "Payment",
             "amount": 1040,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Aug-26",
+            "voucherNo": 1210,
+            "type": "Payment",
+            "amount": 1060,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Aug-26",
+            "voucherNo": 1241,
+            "type": "Payment",
+            "amount": 1060,
             "drCr": "Cr"
           },
           {
@@ -25005,6 +25096,34 @@
             "drCr": "Cr"
           },
           {
+            "date": "5-Aug-26",
+            "voucherNo": 1211,
+            "type": "Payment",
+            "amount": 3140,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1220,
+            "type": "Payment",
+            "amount": 160,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1240,
+            "type": "Payment",
+            "amount": 1040,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1243,
+            "type": "Payment",
+            "amount": 3140,
+            "drCr": "Cr"
+          },
+          {
             "date": "6-Aug-26",
             "voucherNo": 651,
             "type": "Receipt",
@@ -25061,6 +25180,34 @@
             "drCr": "Cr"
           },
           {
+            "date": "6-Aug-26",
+            "voucherNo": 1212,
+            "type": "Payment",
+            "amount": 130,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1213,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1221,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1242,
+            "type": "Payment",
+            "amount": 5600,
+            "drCr": "Cr"
+          },
+          {
             "date": "7-Aug-26",
             "voucherNo": 103,
             "type": "Contra",
@@ -25100,6 +25247,27 @@
             "voucherNo": 1134,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Aug-26",
+            "voucherNo": 1214,
+            "type": "Payment",
+            "amount": 810,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Aug-26",
+            "voucherNo": 1222,
+            "type": "Payment",
+            "amount": 1910,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Aug-26",
+            "voucherNo": 1236,
+            "type": "Payment",
+            "amount": 960,
             "drCr": "Cr"
           },
           {
@@ -25156,6 +25324,41 @@
             "voucherNo": 1135,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1215,
+            "type": "Payment",
+            "amount": 1160,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1223,
+            "type": "Payment",
+            "amount": 1060,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1232,
+            "type": "Payment",
+            "amount": 1710,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1244,
+            "type": "Payment",
+            "amount": 1910,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1245,
+            "type": "Payment",
+            "amount": 1160,
             "drCr": "Cr"
           },
           {
@@ -25236,6 +25439,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "9-Aug-26",
+            "voucherNo": 1216,
+            "type": "Payment",
+            "amount": 1160,
+            "drCr": "Cr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1246,
+            "type": "Payment",
+            "amount": 1710,
+            "drCr": "Cr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1247,
+            "type": "Payment",
+            "amount": 1160,
+            "drCr": "Cr"
+          },
+          {
             "date": "10-Aug-26",
             "voucherNo": 669,
             "type": "Receipt",
@@ -25271,6 +25495,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "10-Aug-26",
+            "voucherNo": 1217,
+            "type": "Payment",
+            "amount": 43180,
+            "drCr": "Cr"
+          },
+          {
+            "date": "10-Aug-26",
+            "voucherNo": 1248,
+            "type": "Payment",
+            "amount": 3140,
+            "drCr": "Cr"
+          },
+          {
             "date": "11-Aug-26",
             "voucherNo": 671,
             "type": "Receipt",
@@ -25296,6 +25534,27 @@
             "voucherNo": 1138,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1218,
+            "type": "Payment",
+            "amount": 7510,
+            "drCr": "Cr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1249,
+            "type": "Payment",
+            "amount": 5600,
+            "drCr": "Cr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1254,
+            "type": "Payment",
+            "amount": 45190,
             "drCr": "Cr"
           },
           {
@@ -25352,6 +25611,13 @@
             "voucherNo": 1139,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "12-Aug-26",
+            "voucherNo": 1250,
+            "type": "Payment",
+            "amount": 1160,
             "drCr": "Cr"
           },
           {
@@ -25432,6 +25698,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "13-Aug-26",
+            "voucherNo": 1251,
+            "type": "Payment",
+            "amount": 1160,
+            "drCr": "Cr"
+          },
+          {
             "date": "14-Aug-26",
             "voucherNo": 692,
             "type": "Receipt",
@@ -25464,6 +25737,20 @@
             "voucherNo": 1199,
             "type": "Payment",
             "amount": 420,
+            "drCr": "Cr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1252,
+            "type": "Payment",
+            "amount": 1160,
+            "drCr": "Cr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1253,
+            "type": "Payment",
+            "amount": 1160,
             "drCr": "Cr"
           },
           {
@@ -25593,6 +25880,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "17-Aug-26",
+            "voucherNo": 135,
+            "type": "Contra",
+            "amount": 78000,
+            "drCr": "Cr"
+          },
+          {
             "date": "18-Aug-26",
             "voucherNo": 709,
             "type": "Receipt",
@@ -25719,10 +26013,17 @@
             "drCr": "Cr"
           },
           {
+            "date": "20-Aug-26",
+            "voucherNo": 1224,
+            "type": "Payment",
+            "amount": 5950,
+            "drCr": "Cr"
+          },
+          {
             "date": "21-Aug-26",
             "voucherNo": 709,
             "type": "Payment",
-            "amount": 6000,
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -25898,6 +26199,13 @@
             "voucherNo": 1150,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Aug-26",
+            "voucherNo": 1226,
+            "type": "Payment",
+            "amount": 430,
             "drCr": "Cr"
           },
           {
@@ -26090,6 +26398,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "28-Aug-26",
+            "voucherNo": 1233,
+            "type": "Payment",
+            "amount": 780,
+            "drCr": "Cr"
+          },
+          {
             "date": "29-Aug-26",
             "voucherNo": 762,
             "type": "Receipt",
@@ -26125,6 +26440,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "29-Aug-26",
+            "voucherNo": 1227,
+            "type": "Payment",
+            "amount": 7000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "29-Aug-26",
+            "voucherNo": 1228,
+            "type": "Payment",
+            "amount": 780,
+            "drCr": "Cr"
+          },
+          {
             "date": "30-Aug-26",
             "voucherNo": 741,
             "type": "Payment",
@@ -26143,6 +26472,27 @@
             "voucherNo": 1156,
             "type": "Payment",
             "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1229,
+            "type": "Payment",
+            "amount": 1710,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1234,
+            "type": "Payment",
+            "amount": 780,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1235,
+            "type": "Payment",
+            "amount": 7000,
             "drCr": "Cr"
           },
           {
@@ -26223,6 +26573,48 @@
             "drCr": "Cr"
           },
           {
+            "date": "31-Aug-26",
+            "voucherNo": 127,
+            "type": "Contra",
+            "amount": 54700,
+            "drCr": "Cr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 144,
+            "type": "Contra",
+            "amount": 55000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 145,
+            "type": "Contra",
+            "amount": 73500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 128,
+            "type": "Contra",
+            "amount": 77000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 131,
+            "type": "Contra",
+            "amount": 54000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 1225,
+            "type": "Payment",
+            "amount": 920,
+            "drCr": "Cr"
+          },
+          {
             "date": "1-Sep-26",
             "voucherNo": 768,
             "type": "Receipt",
@@ -26247,14 +26639,14 @@
             "date": "1-Sep-26",
             "voucherNo": 758,
             "type": "Payment",
-            "amount": 600,
+            "amount": 1948,
             "drCr": "Cr"
           },
           {
             "date": "1-Sep-26",
-            "voucherNo": 144,
-            "type": "Contra",
-            "amount": 55000,
+            "voucherNo": 1255,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -26279,6 +26671,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "2-Sep-26",
+            "voucherNo": 1256,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "3-Sep-26",
             "voucherNo": 789,
             "type": "Receipt",
@@ -26287,9 +26686,9 @@
           },
           {
             "date": "3-Sep-26",
-            "voucherNo": 145,
-            "type": "Contra",
-            "amount": 73500,
+            "voucherNo": 1257,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -26298,6 +26697,20 @@
             "type": "Receipt",
             "amount": 25000,
             "drCr": "Dr"
+          },
+          {
+            "date": "4-Sep-26",
+            "voucherNo": 1258,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Sep-26",
+            "voucherNo": 1350,
+            "type": "Payment",
+            "amount": 3000,
+            "drCr": "Cr"
           },
           {
             "date": "5-Sep-26",
@@ -26405,6 +26818,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "5-Sep-26",
+            "voucherNo": 1259,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "6-Sep-26",
             "voucherNo": 765,
             "type": "Payment",
@@ -26419,6 +26839,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "6-Sep-26",
+            "voucherNo": 1260,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "7-Sep-26",
             "voucherNo": 766,
             "type": "Payment",
@@ -26431,20 +26858,6 @@
             "type": "Receipt",
             "amount": 18535,
             "drCr": "Dr"
-          },
-          {
-            "date": "7-Sep-26",
-            "voucherNo": 127,
-            "type": "Contra",
-            "amount": 54700,
-            "drCr": "Cr"
-          },
-          {
-            "date": "7-Sep-26",
-            "voucherNo": 128,
-            "type": "Contra",
-            "amount": 77000,
-            "drCr": "Cr"
           },
           {
             "date": "7-Sep-26",
@@ -26465,6 +26878,13 @@
             "voucherNo": 147,
             "type": "Contra",
             "amount": 70000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Sep-26",
+            "voucherNo": 1261,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -26510,6 +26930,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "8-Sep-26",
+            "voucherNo": 1262,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "9-Sep-26",
             "voucherNo": 824,
             "type": "Receipt",
@@ -26545,6 +26972,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "9-Sep-26",
+            "voucherNo": 1263,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "9-Sep-26",
+            "voucherNo": 1351,
+            "type": "Payment",
+            "amount": 2730,
+            "drCr": "Cr"
+          },
+          {
             "date": "10-Sep-26",
             "voucherNo": 789,
             "type": "Payment",
@@ -26573,6 +27014,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "10-Sep-26",
+            "voucherNo": 1264,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "10-Sep-26",
+            "voucherNo": 1352,
+            "type": "Payment",
+            "amount": 2730,
+            "drCr": "Cr"
+          },
+          {
             "date": "11-Sep-26",
             "voucherNo": 791,
             "type": "Payment",
@@ -26598,6 +27053,20 @@
             "voucherNo": 792,
             "type": "Payment",
             "amount": 750,
+            "drCr": "Cr"
+          },
+          {
+            "date": "11-Sep-26",
+            "voucherNo": 1265,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "11-Sep-26",
+            "voucherNo": 1353,
+            "type": "Payment",
+            "amount": 2730,
             "drCr": "Cr"
           },
           {
@@ -26643,6 +27112,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "12-Sep-26",
+            "voucherNo": 1266,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "12-Sep-26",
+            "voucherNo": 1354,
+            "type": "Payment",
+            "amount": 2730,
+            "drCr": "Cr"
+          },
+          {
             "date": "13-Sep-26",
             "voucherNo": 796,
             "type": "Payment",
@@ -26657,6 +27140,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "13-Sep-26",
+            "voucherNo": 1267,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "13-Sep-26",
+            "voucherNo": 1355,
+            "type": "Payment",
+            "amount": 2730,
+            "drCr": "Cr"
+          },
+          {
             "date": "14-Sep-26",
             "voucherNo": 848,
             "type": "Receipt",
@@ -26669,6 +27166,20 @@
             "type": "Receipt",
             "amount": 79340,
             "drCr": "Dr"
+          },
+          {
+            "date": "14-Sep-26",
+            "voucherNo": 1268,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "14-Sep-26",
+            "voucherNo": 1356,
+            "type": "Payment",
+            "amount": 2730,
+            "drCr": "Cr"
           },
           {
             "date": "15-Sep-26",
@@ -26734,10 +27245,17 @@
             "drCr": "Cr"
           },
           {
-            "date": "16-Sep-26",
-            "voucherNo": 131,
-            "type": "Contra",
-            "amount": 54000,
+            "date": "15-Sep-26",
+            "voucherNo": 1269,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "15-Sep-26",
+            "voucherNo": 1357,
+            "type": "Payment",
+            "amount": 2730,
             "drCr": "Cr"
           },
           {
@@ -26811,10 +27329,17 @@
             "drCr": "Dr"
           },
           {
-            "date": "17-Sep-26",
-            "voucherNo": 135,
-            "type": "Contra",
-            "amount": 78000,
+            "date": "16-Sep-26",
+            "voucherNo": 1270,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "16-Sep-26",
+            "voucherNo": 1358,
+            "type": "Payment",
+            "amount": 2730,
             "drCr": "Cr"
           },
           {
@@ -26888,6 +27413,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "17-Sep-26",
+            "voucherNo": 1271,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "17-Sep-26",
+            "voucherNo": 1359,
+            "type": "Payment",
+            "amount": 2730,
+            "drCr": "Cr"
+          },
+          {
             "date": "18-Sep-26",
             "voucherNo": 885,
             "type": "Receipt",
@@ -26916,6 +27455,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "18-Sep-26",
+            "voucherNo": 1272,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "19-Sep-26",
             "voucherNo": 895,
             "type": "Receipt",
@@ -26934,6 +27480,20 @@
             "voucherNo": 878,
             "type": "Payment",
             "amount": 210,
+            "drCr": "Cr"
+          },
+          {
+            "date": "19-Sep-26",
+            "voucherNo": 1273,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "19-Sep-26",
+            "voucherNo": 1360,
+            "type": "Payment",
+            "amount": 23725,
             "drCr": "Cr"
           },
           {
@@ -26979,6 +27539,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "20-Sep-26",
+            "voucherNo": 1274,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "21-Sep-26",
             "voucherNo": 137,
             "type": "Contra",
@@ -26997,6 +27564,20 @@
             "voucherNo": 837,
             "type": "Payment",
             "amount": 920,
+            "drCr": "Cr"
+          },
+          {
+            "date": "21-Sep-26",
+            "voucherNo": 1275,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "21-Sep-26",
+            "voucherNo": 1361,
+            "type": "Payment",
+            "amount": 23725,
             "drCr": "Cr"
           },
           {
@@ -27049,11 +27630,25 @@
             "drCr": "Cr"
           },
           {
+            "date": "22-Sep-26",
+            "voucherNo": 1276,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "23-Sep-26",
             "voucherNo": 912,
             "type": "Receipt",
             "amount": 13000,
             "drCr": "Dr"
+          },
+          {
+            "date": "23-Sep-26",
+            "voucherNo": 1277,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "24-Sep-26",
@@ -27081,6 +27676,27 @@
             "voucherNo": 857,
             "type": "Payment",
             "amount": 430,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1278,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1362,
+            "type": "Payment",
+            "amount": 23725,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1363,
+            "type": "Payment",
+            "amount": 7100,
             "drCr": "Cr"
           },
           {
@@ -27112,6 +27728,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "25-Sep-26",
+            "voucherNo": 1279,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "25-Sep-26",
+            "voucherNo": 1364,
+            "type": "Payment",
+            "amount": 1550,
+            "drCr": "Cr"
+          },
+          {
             "date": "26-Sep-26",
             "voucherNo": 934,
             "type": "Receipt",
@@ -27137,6 +27767,20 @@
             "voucherNo": 859,
             "type": "Payment",
             "amount": 200,
+            "drCr": "Cr"
+          },
+          {
+            "date": "26-Sep-26",
+            "voucherNo": 1280,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "26-Sep-26",
+            "voucherNo": 1365,
+            "type": "Payment",
+            "amount": 1550,
             "drCr": "Cr"
           },
           {
@@ -27196,6 +27840,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "27-Sep-26",
+            "voucherNo": 1281,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "27-Sep-26",
+            "voucherNo": 1366,
+            "type": "Payment",
+            "amount": 1550,
+            "drCr": "Cr"
+          },
+          {
             "date": "28-Sep-26",
             "voucherNo": 939,
             "type": "Receipt",
@@ -27215,6 +27873,13 @@
             "type": "Receipt",
             "amount": 32542,
             "drCr": "Dr"
+          },
+          {
+            "date": "28-Sep-26",
+            "voucherNo": 1282,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "29-Sep-26",
@@ -27280,6 +27945,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "29-Sep-26",
+            "voucherNo": 1283,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "30-Sep-26",
             "voucherNo": 943,
             "type": "Receipt",
@@ -27336,6 +28008,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "30-Sep-26",
+            "voucherNo": 146,
+            "type": "Contra",
+            "amount": 78000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Sep-26",
+            "voucherNo": 1284,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "1-Oct-26",
             "voucherNo": 968,
             "type": "Receipt",
@@ -27371,6 +28057,55 @@
             "drCr": "Cr"
           },
           {
+            "date": "1-Oct-26",
+            "voucherNo": 1285,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1367,
+            "type": "Payment",
+            "amount": 750,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1371,
+            "type": "Payment",
+            "amount": 4600,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1372,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1397,
+            "type": "Payment",
+            "amount": 10300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1403,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1432,
+            "type": "Payment",
+            "amount": 4660,
+            "drCr": "Cr"
+          },
+          {
             "date": "2-Oct-26",
             "voucherNo": 969,
             "type": "Receipt",
@@ -27399,6 +28134,48 @@
             "drCr": "Dr"
           },
           {
+            "date": "2-Oct-26",
+            "voucherNo": 1286,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1368,
+            "type": "Payment",
+            "amount": 1300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1373,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1398,
+            "type": "Payment",
+            "amount": 10300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1404,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1433,
+            "type": "Payment",
+            "amount": 4660,
+            "drCr": "Cr"
+          },
+          {
             "date": "3-Oct-26",
             "voucherNo": 972,
             "type": "Receipt",
@@ -27417,6 +28194,48 @@
             "voucherNo": 918,
             "type": "Payment",
             "amount": 240,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1287,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1369,
+            "type": "Payment",
+            "amount": 8900,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1370,
+            "type": "Payment",
+            "amount": 440,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1374,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1405,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1434,
+            "type": "Payment",
+            "amount": 4660,
             "drCr": "Cr"
           },
           {
@@ -27455,6 +28274,34 @@
             "drCr": "Cr"
           },
           {
+            "date": "4-Oct-26",
+            "voucherNo": 1288,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1375,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1406,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1435,
+            "type": "Payment",
+            "amount": 4660,
+            "drCr": "Cr"
+          },
+          {
             "date": "5-Oct-26",
             "voucherNo": 974,
             "type": "Receipt",
@@ -27476,18 +28323,39 @@
             "drCr": "Cr"
           },
           {
+            "date": "5-Oct-26",
+            "voucherNo": 1289,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1376,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1407,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1436,
+            "type": "Payment",
+            "amount": 4660,
+            "drCr": "Cr"
+          },
+          {
             "date": "6-Oct-26",
             "voucherNo": 975,
             "type": "Receipt",
             "amount": 5000,
             "drCr": "Dr"
-          },
-          {
-            "date": "6-Oct-26",
-            "voucherNo": 146,
-            "type": "Contra",
-            "amount": 78000,
-            "drCr": "Cr"
           },
           {
             "date": "6-Oct-26",
@@ -27515,6 +28383,34 @@
             "voucherNo": 925,
             "type": "Payment",
             "amount": 6700,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1290,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1377,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1408,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1437,
+            "type": "Payment",
+            "amount": 4660,
             "drCr": "Cr"
           },
           {
@@ -27595,6 +28491,34 @@
             "drCr": "Cr"
           },
           {
+            "date": "7-Oct-26",
+            "voucherNo": 1291,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1378,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1409,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1438,
+            "type": "Payment",
+            "amount": 4660,
+            "drCr": "Cr"
+          },
+          {
             "date": "8-Oct-26",
             "voucherNo": 1006,
             "type": "Receipt",
@@ -27606,6 +28530,34 @@
             "voucherNo": 953,
             "type": "Payment",
             "amount": 1870,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1292,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1379,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1410,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1439,
+            "type": "Payment",
+            "amount": 4660,
             "drCr": "Cr"
           },
           {
@@ -27637,6 +28589,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "9-Oct-26",
+            "voucherNo": 1293,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "9-Oct-26",
+            "voucherNo": 1411,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "10-Oct-26",
             "voucherNo": 1008,
             "type": "Receipt",
@@ -27649,6 +28615,20 @@
             "type": "Receipt",
             "amount": 13500,
             "drCr": "Dr"
+          },
+          {
+            "date": "10-Oct-26",
+            "voucherNo": 1294,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "10-Oct-26",
+            "voucherNo": 1400,
+            "type": "Payment",
+            "amount": 10300,
+            "drCr": "Cr"
           },
           {
             "date": "11-Oct-26",
@@ -27686,6 +28666,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "11-Oct-26",
+            "voucherNo": 1295,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "11-Oct-26",
+            "voucherNo": 1380,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "11-Oct-26",
+            "voucherNo": 1412,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "12-Oct-26",
             "voucherNo": 1031,
             "type": "Receipt",
@@ -27704,6 +28705,27 @@
             "voucherNo": 957,
             "type": "Payment",
             "amount": 2480,
+            "drCr": "Cr"
+          },
+          {
+            "date": "12-Oct-26",
+            "voucherNo": 1296,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "12-Oct-26",
+            "voucherNo": 1381,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "12-Oct-26",
+            "voucherNo": 1413,
+            "type": "Payment",
+            "amount": 2590,
             "drCr": "Cr"
           },
           {
@@ -27798,6 +28820,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "13-Oct-26",
+            "voucherNo": 1297,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "13-Oct-26",
+            "voucherNo": 1382,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "13-Oct-26",
+            "voucherNo": 1414,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "14-Oct-26",
             "voucherNo": 1039,
             "type": "Receipt",
@@ -27844,6 +28887,27 @@
             "voucherNo": 963,
             "type": "Payment",
             "amount": 4750,
+            "drCr": "Cr"
+          },
+          {
+            "date": "14-Oct-26",
+            "voucherNo": 1298,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "14-Oct-26",
+            "voucherNo": 1383,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "14-Oct-26",
+            "voucherNo": 1415,
+            "type": "Payment",
+            "amount": 2590,
             "drCr": "Cr"
           },
           {
@@ -27896,6 +28960,34 @@
             "drCr": "Cr"
           },
           {
+            "date": "15-Oct-26",
+            "voucherNo": 1299,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1384,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1401,
+            "type": "Payment",
+            "amount": 10300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1416,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "16-Oct-26",
             "voucherNo": 154,
             "type": "Contra",
@@ -27914,6 +29006,27 @@
             "voucherNo": 983,
             "type": "Payment",
             "amount": 4635,
+            "drCr": "Cr"
+          },
+          {
+            "date": "16-Oct-26",
+            "voucherNo": 1300,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "16-Oct-26",
+            "voucherNo": 1385,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "16-Oct-26",
+            "voucherNo": 1417,
+            "type": "Payment",
+            "amount": 2590,
             "drCr": "Cr"
           },
           {
@@ -27959,6 +29072,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "17-Oct-26",
+            "voucherNo": 1301,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "17-Oct-26",
+            "voucherNo": 1386,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "17-Oct-26",
+            "voucherNo": 1418,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "18-Oct-26",
             "voucherNo": 1073,
             "type": "Receipt",
@@ -27991,6 +29125,27 @@
             "voucherNo": 986,
             "type": "Payment",
             "amount": 380,
+            "drCr": "Cr"
+          },
+          {
+            "date": "18-Oct-26",
+            "voucherNo": 1302,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "18-Oct-26",
+            "voucherNo": 1387,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "18-Oct-26",
+            "voucherNo": 1419,
+            "type": "Payment",
+            "amount": 2590,
             "drCr": "Cr"
           },
           {
@@ -28029,6 +29184,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "19-Oct-26",
+            "voucherNo": 1303,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "19-Oct-26",
+            "voucherNo": 1388,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "19-Oct-26",
+            "voucherNo": 1420,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "20-Oct-26",
             "voucherNo": 1079,
             "type": "Receipt",
@@ -28040,6 +29216,27 @@
             "voucherNo": 989,
             "type": "Payment",
             "amount": 4900,
+            "drCr": "Cr"
+          },
+          {
+            "date": "20-Oct-26",
+            "voucherNo": 1304,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "20-Oct-26",
+            "voucherNo": 1389,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "20-Oct-26",
+            "voucherNo": 1421,
+            "type": "Payment",
+            "amount": 2590,
             "drCr": "Cr"
           },
           {
@@ -28071,6 +29268,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "21-Oct-26",
+            "voucherNo": 1305,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "21-Oct-26",
+            "voucherNo": 1390,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "21-Oct-26",
+            "voucherNo": 1422,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "22-Oct-26",
             "voucherNo": 159,
             "type": "Contra",
@@ -28085,6 +29303,27 @@
             "drCr": "Dr"
           },
           {
+            "date": "22-Oct-26",
+            "voucherNo": 1306,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "22-Oct-26",
+            "voucherNo": 1391,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "22-Oct-26",
+            "voucherNo": 1423,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "23-Oct-26",
             "voucherNo": 1105,
             "type": "Receipt",
@@ -28097,6 +29336,27 @@
             "type": "Receipt",
             "amount": 4250,
             "drCr": "Dr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1307,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1392,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1424,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
           },
           {
             "date": "24-Oct-26",
@@ -28127,6 +29387,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "24-Oct-26",
+            "voucherNo": 1308,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Oct-26",
+            "voucherNo": 1393,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Oct-26",
+            "voucherNo": 1425,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "25-Oct-26",
             "voucherNo": 1111,
             "type": "Receipt",
@@ -28145,6 +29426,34 @@
             "voucherNo": 993,
             "type": "Payment",
             "amount": 1550,
+            "drCr": "Cr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1309,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1394,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1402,
+            "type": "Payment",
+            "amount": 10300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1426,
+            "type": "Payment",
+            "amount": 2590,
             "drCr": "Cr"
           },
           {
@@ -28180,6 +29489,27 @@
             "voucherNo": 995,
             "type": "Payment",
             "amount": 12260,
+            "drCr": "Cr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1310,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1395,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1427,
+            "type": "Payment",
+            "amount": 2590,
             "drCr": "Cr"
           },
           {
@@ -28239,6 +29569,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "27-Oct-26",
+            "voucherNo": 1311,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "27-Oct-26",
+            "voucherNo": 1396,
+            "type": "Payment",
+            "amount": 1460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "27-Oct-26",
+            "voucherNo": 1428,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "28-Oct-26",
             "voucherNo": 1151,
             "type": "Receipt",
@@ -28260,6 +29611,20 @@
             "drCr": "Cr"
           },
           {
+            "date": "28-Oct-26",
+            "voucherNo": 1312,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Oct-26",
+            "voucherNo": 1429,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
             "date": "29-Oct-26",
             "voucherNo": 1153,
             "type": "Receipt",
@@ -28271,6 +29636,20 @@
             "voucherNo": 1001,
             "type": "Payment",
             "amount": 860,
+            "drCr": "Cr"
+          },
+          {
+            "date": "29-Oct-26",
+            "voucherNo": 1313,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "29-Oct-26",
+            "voucherNo": 1430,
+            "type": "Payment",
+            "amount": 2590,
             "drCr": "Cr"
           },
           {
@@ -28292,6 +29671,41 @@
             "voucherNo": 1002,
             "type": "Payment",
             "amount": 1050,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1314,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 163,
+            "type": "Contra",
+            "amount": 108300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1399,
+            "type": "Payment",
+            "amount": 10300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1431,
+            "type": "Payment",
+            "amount": 2590,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1440,
+            "type": "Payment",
+            "amount": 1104,
             "drCr": "Cr"
           },
           {
@@ -28344,6 +29758,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "31-Oct-26",
+            "voucherNo": 1315,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "1-Nov-26",
             "voucherNo": 1160,
             "type": "Receipt",
@@ -28362,6 +29783,13 @@
             "voucherNo": 1005,
             "type": "Payment",
             "amount": 4800,
+            "drCr": "Cr"
+          },
+          {
+            "date": "1-Nov-26",
+            "voucherNo": 1316,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -28387,9 +29815,9 @@
           },
           {
             "date": "2-Nov-26",
-            "voucherNo": 163,
-            "type": "Contra",
-            "amount": 108300,
+            "voucherNo": 1317,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -28418,6 +29846,13 @@
             "voucherNo": 164,
             "type": "Contra",
             "amount": 11100,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Nov-26",
+            "voucherNo": 1318,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -28484,6 +29919,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "4-Nov-26",
+            "voucherNo": 1319,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "5-Nov-26",
             "voucherNo": 1027,
             "type": "Payment",
@@ -28496,6 +29938,13 @@
             "type": "Receipt",
             "amount": 30710,
             "drCr": "Dr"
+          },
+          {
+            "date": "5-Nov-26",
+            "voucherNo": 1320,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "6-Nov-26",
@@ -28526,6 +29975,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "6-Nov-26",
+            "voucherNo": 1321,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "7-Nov-26",
             "voucherNo": 1191,
             "type": "Receipt",
@@ -28540,10 +29996,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "7-Nov-26",
+            "voucherNo": 1322,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "8-Nov-26",
             "voucherNo": 1037,
             "type": "Payment",
             "amount": 120,
+            "drCr": "Cr"
+          },
+          {
+            "date": "8-Nov-26",
+            "voucherNo": 1323,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -28624,6 +30094,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "9-Nov-26",
+            "voucherNo": 1324,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "10-Nov-26",
             "voucherNo": 1044,
             "type": "Payment",
@@ -28680,6 +30157,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "10-Nov-26",
+            "voucherNo": 1325,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "11-Nov-26",
             "voucherNo": 1049,
             "type": "Payment",
@@ -28722,6 +30206,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "11-Nov-26",
+            "voucherNo": 1326,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "12-Nov-26",
             "voucherNo": 1229,
             "type": "Receipt",
@@ -28755,6 +30246,13 @@
             "type": "Receipt",
             "amount": 12000,
             "drCr": "Dr"
+          },
+          {
+            "date": "12-Nov-26",
+            "voucherNo": 1327,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "13-Nov-26",
@@ -28799,11 +30297,25 @@
             "drCr": "Cr"
           },
           {
+            "date": "13-Nov-26",
+            "voucherNo": 1328,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "14-Nov-26",
             "voucherNo": 1259,
             "type": "Receipt",
             "amount": 15000,
             "drCr": "Dr"
+          },
+          {
+            "date": "14-Nov-26",
+            "voucherNo": 1329,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "15-Nov-26",
@@ -28832,6 +30344,13 @@
             "type": "Receipt",
             "amount": 19187,
             "drCr": "Dr"
+          },
+          {
+            "date": "15-Nov-26",
+            "voucherNo": 1330,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "16-Nov-26",
@@ -28890,6 +30409,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "16-Nov-26",
+            "voucherNo": 1331,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "17-Nov-26",
             "voucherNo": 1077,
             "type": "Payment",
@@ -28916,6 +30442,13 @@
             "type": "Receipt",
             "amount": 16500,
             "drCr": "Dr"
+          },
+          {
+            "date": "17-Nov-26",
+            "voucherNo": 1332,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "18-Nov-26",
@@ -29002,6 +30535,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "18-Nov-26",
+            "voucherNo": 1333,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "18-Nov-26",
+            "voucherNo": 1334,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "19-Nov-26",
             "voucherNo": 1086,
             "type": "Payment",
@@ -29037,6 +30584,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "19-Nov-26",
+            "voucherNo": 1335,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "20-Nov-26",
             "voucherNo": 1088,
             "type": "Payment",
@@ -29058,6 +30612,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "20-Nov-26",
+            "voucherNo": 1336,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "21-Nov-26",
             "voucherNo": 1286,
             "type": "Receipt",
@@ -29070,6 +30631,13 @@
             "type": "Receipt",
             "amount": 17905,
             "drCr": "Dr"
+          },
+          {
+            "date": "21-Nov-26",
+            "voucherNo": 1337,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "22-Nov-26",
@@ -29091,6 +30659,13 @@
             "type": "Receipt",
             "amount": 21000,
             "drCr": "Dr"
+          },
+          {
+            "date": "22-Nov-26",
+            "voucherNo": 1338,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "23-Nov-26",
@@ -29128,6 +30703,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "23-Nov-26",
+            "voucherNo": 1339,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "24-Nov-26",
             "voucherNo": 1093,
             "type": "Payment",
@@ -29147,6 +30729,13 @@
             "type": "Receipt",
             "amount": 13000,
             "drCr": "Dr"
+          },
+          {
+            "date": "24-Nov-26",
+            "voucherNo": 1340,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
           },
           {
             "date": "25-Nov-26",
@@ -29181,6 +30770,13 @@
             "voucherNo": 1160,
             "type": "Payment",
             "amount": 1060,
+            "drCr": "Cr"
+          },
+          {
+            "date": "25-Nov-26",
+            "voucherNo": 1341,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -29240,6 +30836,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "26-Nov-26",
+            "voucherNo": 1342,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "27-Nov-26",
             "voucherNo": 1323,
             "type": "Receipt",
@@ -29251,6 +30854,13 @@
             "voucherNo": 1165,
             "type": "Payment",
             "amount": 100,
+            "drCr": "Cr"
+          },
+          {
+            "date": "27-Nov-26",
+            "voucherNo": 1343,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Cr"
           },
           {
@@ -29317,6 +30927,13 @@
             "drCr": "Cr"
           },
           {
+            "date": "28-Nov-26",
+            "voucherNo": 1344,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "29-Nov-26",
             "voucherNo": 1324,
             "type": "Receipt",
@@ -29359,6 +30976,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "29-Nov-26",
+            "voucherNo": 1345,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "29-Nov-26",
+            "voucherNo": 1441,
+            "type": "Payment",
+            "amount": 7650,
+            "drCr": "Cr"
+          },
+          {
             "date": "30-Nov-26",
             "voucherNo": 1331,
             "type": "Receipt",
@@ -29391,6 +31022,20 @@
             "voucherNo": 177,
             "type": "Contra",
             "amount": 182000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 1346,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 1442,
+            "type": "Payment",
+            "amount": 780,
             "drCr": "Cr"
           },
           {
@@ -29429,11 +31074,46 @@
             "drCr": "Cr"
           },
           {
+            "date": "1-Dec-26",
+            "voucherNo": 1347,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
             "date": "2-Dec-26",
             "voucherNo": 1337,
             "type": "Receipt",
             "amount": 11000,
             "drCr": "Dr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1348,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1443,
+            "type": "Payment",
+            "amount": 390,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1444,
+            "type": "Payment",
+            "amount": 700,
+            "drCr": "Cr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1445,
+            "type": "Payment",
+            "amount": 340,
+            "drCr": "Cr"
           },
           {
             "date": "3-Dec-26",
@@ -29450,6 +31130,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "3-Dec-26",
+            "voucherNo": 1349,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 1446,
+            "type": "Payment",
+            "amount": 1310,
+            "drCr": "Cr"
+          },
+          {
             "date": "4-Dec-26",
             "voucherNo": 1369,
             "type": "Receipt",
@@ -29462,6 +31156,62 @@
             "type": "Receipt",
             "amount": 27000,
             "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1447,
+            "type": "Payment",
+            "amount": 2480,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1373,
+            "type": "Receipt",
+            "amount": 12300,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1448,
+            "type": "Payment",
+            "amount": 13460,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1374,
+            "type": "Receipt",
+            "amount": 5000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1375,
+            "type": "Receipt",
+            "amount": 12000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1449,
+            "type": "Payment",
+            "amount": 5340,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": 1376,
+            "type": "Receipt",
+            "amount": 16000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": 1450,
+            "type": "Payment",
+            "amount": 6281,
+            "drCr": "Cr"
           }
         ],
         "partyType": "wholesaler",
@@ -32466,7 +34216,7 @@
       {
         "ledgerName": "CGST@",
         "openingBalance": 2467361.1,
-        "closingBalance": 2911484.33,
+        "closingBalance": 2913626.77,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -43821,6 +45571,41 @@
             "type": "Tax Invoice",
             "amount": 83.99,
             "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1655/26-27",
+            "type": "Tax Invoice",
+            "amount": 6.79,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1656/26-27",
+            "type": "Tax Invoice",
+            "amount": 228.57,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1657/26-27",
+            "type": "Tax Invoice",
+            "amount": 844.31,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1658/26-27",
+            "type": "Tax Invoice",
+            "amount": 201.43,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1659/26-27",
+            "type": "Tax Invoice",
+            "amount": 861.34,
+            "drCr": "Cr"
           }
         ],
         "partyType": "wholesaler",
@@ -43843,7 +45628,7 @@
       {
         "ledgerName": "IGST",
         "openingBalance": -2922967.52,
-        "closingBalance": -3603582.14,
+        "closingBalance": -3617982.14,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -47598,6 +49383,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "30-Nov-26",
+            "voucherNo": 545,
+            "type": "Purchase",
+            "amount": 14400,
+            "drCr": "Dr"
+          },
+          {
             "date": "3-Dec-26",
             "voucherNo": "1640/26-27",
             "type": "Tax Invoice",
@@ -47613,14 +49405,14 @@
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 545,
+            "voucherNo": 546,
             "type": "Purchase",
             "amount": 4882.04,
             "drCr": "Dr"
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 546,
+            "voucherNo": 547,
             "type": "Purchase",
             "amount": 2156.96,
             "drCr": "Dr"
@@ -47667,7 +49459,7 @@
       {
         "ledgerName": "SGST @",
         "openingBalance": 2468362.35,
-        "closingBalance": 2912485.58,
+        "closingBalance": 2914628.02,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -59022,6 +60814,41 @@
             "type": "Tax Invoice",
             "amount": 83.99,
             "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1655/26-27",
+            "type": "Tax Invoice",
+            "amount": 6.79,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1656/26-27",
+            "type": "Tax Invoice",
+            "amount": 228.57,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1657/26-27",
+            "type": "Tax Invoice",
+            "amount": 844.31,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1658/26-27",
+            "type": "Tax Invoice",
+            "amount": 201.43,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1659/26-27",
+            "type": "Tax Invoice",
+            "amount": 861.34,
+            "drCr": "Cr"
           }
         ],
         "partyType": "wholesaler",
@@ -62071,7 +63898,7 @@
       {
         "ledgerName": "STYLE F/W(MATHURA SAHU), PADAMPUR",
         "openingBalance": -42560,
-        "closingBalance": -50134,
+        "closingBalance": -86310,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -62254,6 +64081,13 @@
             "type": "Receipt",
             "amount": 10000,
             "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1659/26-27",
+            "type": "Tax Invoice",
+            "amount": 36176,
+            "drCr": "Dr"
           }
         ]
       },
@@ -63036,8 +64870,29 @@
       {
         "ledgerName": "DASAHARA MAMULI",
         "openingBalance": 0,
-        "closingBalance": -30150,
+        "closingBalance": -102450,
         "entries": [
+          {
+            "date": "19-Sep-26",
+            "voucherNo": 1360,
+            "type": "Payment",
+            "amount": 23100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "21-Sep-26",
+            "voucherNo": 1361,
+            "type": "Payment",
+            "amount": 23100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1362,
+            "type": "Payment",
+            "amount": 23100,
+            "drCr": "Dr"
+          },
           {
             "date": "30-Sep-26",
             "voucherNo": 892,
@@ -63120,6 +64975,13 @@
             "voucherNo": 1001,
             "type": "Payment",
             "amount": 50,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1448,
+            "type": "Payment",
+            "amount": 3000,
             "drCr": "Dr"
           }
         ]
@@ -63228,7 +65090,7 @@
       {
         "ledgerName": "Discount Allowed",
         "openingBalance": 0,
-        "closingBalance": -43679,
+        "closingBalance": -44073,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -63712,6 +65574,13 @@
             "type": "Journal",
             "amount": 399,
             "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 418,
+            "type": "Journal",
+            "amount": 394,
+            "drCr": "Dr"
           }
         ]
       },
@@ -63812,7 +65681,7 @@
       {
         "ledgerName": "Fuel Expenses",
         "openingBalance": 0,
-        "closingBalance": -116255,
+        "closingBalance": -183035,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -63913,6 +65782,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "2-Aug-26",
+            "voucherNo": 1208,
+            "type": "Payment",
+            "amount": 500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Aug-26",
+            "voucherNo": 1239,
+            "type": "Payment",
+            "amount": 4000,
+            "drCr": "Dr"
+          },
+          {
             "date": "4-Aug-26",
             "voucherNo": 661,
             "type": "Payment",
@@ -63929,6 +65812,13 @@
           {
             "date": "6-Aug-26",
             "voucherNo": 669,
+            "type": "Payment",
+            "amount": 500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1221,
             "type": "Payment",
             "amount": 500,
             "drCr": "Dr"
@@ -63980,6 +65870,13 @@
             "voucherNo": 1202,
             "type": "Payment",
             "amount": 3000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Aug-26",
+            "voucherNo": 1224,
+            "type": "Payment",
+            "amount": 3400,
             "drCr": "Dr"
           },
           {
@@ -64053,6 +65950,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Oct-26",
+            "voucherNo": 1397,
+            "type": "Payment",
+            "amount": 4000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1432,
+            "type": "Payment",
+            "amount": 4060,
+            "drCr": "Dr"
+          },
+          {
             "date": "2-Oct-26",
             "voucherNo": 916,
             "type": "Payment",
@@ -64060,10 +65971,59 @@
             "drCr": "Dr"
           },
           {
+            "date": "2-Oct-26",
+            "voucherNo": 1398,
+            "type": "Payment",
+            "amount": 4000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1433,
+            "type": "Payment",
+            "amount": 4060,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1370,
+            "type": "Payment",
+            "amount": 250,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1434,
+            "type": "Payment",
+            "amount": 4060,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1435,
+            "type": "Payment",
+            "amount": 4060,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1436,
+            "type": "Payment",
+            "amount": 4060,
+            "drCr": "Dr"
+          },
+          {
             "date": "6-Oct-26",
             "voucherNo": 924,
             "type": "Payment",
             "amount": 500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1437,
+            "type": "Payment",
+            "amount": 4060,
             "drCr": "Dr"
           },
           {
@@ -64078,6 +66038,27 @@
             "voucherNo": 927,
             "type": "Payment",
             "amount": 2500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1438,
+            "type": "Payment",
+            "amount": 4060,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1439,
+            "type": "Payment",
+            "amount": 4060,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Oct-26",
+            "voucherNo": 1400,
+            "type": "Payment",
+            "amount": 4000,
             "drCr": "Dr"
           },
           {
@@ -64102,10 +66083,31 @@
             "drCr": "Dr"
           },
           {
+            "date": "15-Oct-26",
+            "voucherNo": 1401,
+            "type": "Payment",
+            "amount": 4000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1402,
+            "type": "Payment",
+            "amount": 4000,
+            "drCr": "Dr"
+          },
+          {
             "date": "26-Oct-26",
             "voucherNo": 995,
             "type": "Payment",
             "amount": 5360,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1399,
+            "type": "Payment",
+            "amount": 4000,
             "drCr": "Dr"
           },
           {
@@ -64148,6 +66150,13 @@
             "voucherNo": 1167,
             "type": "Payment",
             "amount": 4060,
+            "drCr": "Dr"
+          },
+          {
+            "date": "29-Nov-26",
+            "voucherNo": 1441,
+            "type": "Payment",
+            "amount": 1650,
             "drCr": "Dr"
           }
         ]
@@ -65212,7 +67221,7 @@
       {
         "ledgerName": "Miscellaneous Expenses",
         "openingBalance": 0,
-        "closingBalance": -82820,
+        "closingBalance": -105050,
         "entries": [
           {
             "date": "10-Apr-26",
@@ -65495,6 +67504,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Aug-26",
+            "voucherNo": 1207,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1237,
+            "type": "Payment",
+            "amount": 240,
+            "drCr": "Dr"
+          },
+          {
             "date": "3-Aug-26",
             "voucherNo": 655,
             "type": "Payment",
@@ -65516,10 +67539,52 @@
             "drCr": "Dr"
           },
           {
+            "date": "5-Aug-26",
+            "voucherNo": 1220,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1240,
+            "type": "Payment",
+            "amount": 240,
+            "drCr": "Dr"
+          },
+          {
             "date": "7-Aug-26",
             "voucherNo": 672,
             "type": "Payment",
             "amount": 80,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Aug-26",
+            "voucherNo": 1236,
+            "type": "Payment",
+            "amount": 150,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1216,
+            "type": "Payment",
+            "amount": 60,
+            "drCr": "Dr"
+          },
+          {
+            "date": "12-Aug-26",
+            "voucherNo": 1250,
+            "type": "Payment",
+            "amount": 60,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Aug-26",
+            "voucherNo": 1251,
+            "type": "Payment",
+            "amount": 60,
             "drCr": "Dr"
           },
           {
@@ -65537,6 +67602,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "14-Aug-26",
+            "voucherNo": 1252,
+            "type": "Payment",
+            "amount": 60,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1253,
+            "type": "Payment",
+            "amount": 60,
+            "drCr": "Dr"
+          },
+          {
             "date": "15-Aug-26",
             "voucherNo": 1198,
             "type": "Payment",
@@ -65551,10 +67630,31 @@
             "drCr": "Dr"
           },
           {
+            "date": "29-Aug-26",
+            "voucherNo": 1227,
+            "type": "Payment",
+            "amount": 7000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1235,
+            "type": "Payment",
+            "amount": 7000,
+            "drCr": "Dr"
+          },
+          {
             "date": "31-Aug-26",
             "voucherNo": 749,
             "type": "Payment",
             "amount": 50,
+            "drCr": "Dr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 1225,
+            "type": "Payment",
+            "amount": 510,
             "drCr": "Dr"
           },
           {
@@ -65583,6 +67683,13 @@
             "voucherNo": 837,
             "type": "Payment",
             "amount": 510,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1363,
+            "type": "Payment",
+            "amount": 5750,
             "drCr": "Dr"
           },
           {
@@ -65696,6 +67803,20 @@
             "type": "Payment",
             "amount": 400,
             "drCr": "Dr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1444,
+            "type": "Payment",
+            "amount": 700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1448,
+            "type": "Payment",
+            "amount": 140,
+            "drCr": "Dr"
           }
         ]
       },
@@ -65744,7 +67865,7 @@
       {
         "ledgerName": "NIRAMALA INSENTIVE",
         "openingBalance": 0,
-        "closingBalance": -3720,
+        "closingBalance": -4220,
         "entries": [
           {
             "date": "30-Apr-26",
@@ -65800,6 +67921,13 @@
             "voucherNo": 1027,
             "type": "Payment",
             "amount": 410,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1447,
+            "type": "Payment",
+            "amount": 500,
             "drCr": "Dr"
           }
         ]
@@ -65917,7 +68045,7 @@
       {
         "ledgerName": "PACKING & TRANSPORTATING EXPENSES",
         "openingBalance": 0,
-        "closingBalance": 145650,
+        "closingBalance": 145950,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -68823,6 +70951,13 @@
             "type": "Tax Invoice",
             "amount": 250,
             "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1656/26-27",
+            "type": "Tax Invoice",
+            "amount": 300,
+            "drCr": "Cr"
           }
         ]
       },
@@ -69063,7 +71198,7 @@
       {
         "ledgerName": "ROUND OFF-SALE",
         "openingBalance": 0,
-        "closingBalance": -3.38,
+        "closingBalance": -2.41,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -81216,6 +83351,41 @@
             "type": "Tax Invoice",
             "amount": 0.47,
             "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1655/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.01,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1656/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.06,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1657/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.2,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1658/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.38,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1659/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.34,
+            "drCr": "Cr"
           }
         ]
       },
@@ -81391,7 +83561,7 @@
       {
         "ledgerName": "STAFF INCETIVE",
         "openingBalance": 0,
-        "closingBalance": -12855,
+        "closingBalance": -104085,
         "entries": [
           {
             "date": "8-Apr-26",
@@ -81419,6 +83589,41 @@
             "voucherNo": 128,
             "type": "Journal",
             "amount": 3666,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1211,
+            "type": "Payment",
+            "amount": 2180,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1243,
+            "type": "Payment",
+            "amount": 2180,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Aug-26",
+            "voucherNo": 1217,
+            "type": "Payment",
+            "amount": 41340,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Aug-26",
+            "voucherNo": 1248,
+            "type": "Payment",
+            "amount": 2180,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1254,
+            "type": "Payment",
+            "amount": 43350,
             "drCr": "Dr"
           }
         ]
@@ -82245,7 +84450,7 @@
       {
         "ledgerName": "TRANSPORT EXPENSES",
         "openingBalance": 0,
-        "closingBalance": -193773,
+        "closingBalance": -341885,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -83025,10 +85230,45 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Aug-26",
+            "voucherNo": 1230,
+            "type": "Payment",
+            "amount": 740,
+            "drCr": "Dr"
+          },
+          {
             "date": "2-Aug-26",
             "voucherNo": 654,
             "type": "Payment",
             "amount": 220,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1208,
+            "type": "Payment",
+            "amount": 360,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1231,
+            "type": "Payment",
+            "amount": 740,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1237,
+            "type": "Payment",
+            "amount": 700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1238,
+            "type": "Payment",
+            "amount": 810,
             "drCr": "Dr"
           },
           {
@@ -83046,10 +85286,31 @@
             "drCr": "Dr"
           },
           {
+            "date": "3-Aug-26",
+            "voucherNo": 1209,
+            "type": "Payment",
+            "amount": 810,
+            "drCr": "Dr"
+          },
+          {
             "date": "4-Aug-26",
             "voucherNo": 1194,
             "type": "Payment",
             "amount": 700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Aug-26",
+            "voucherNo": 1210,
+            "type": "Payment",
+            "amount": 920,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Aug-26",
+            "voucherNo": 1241,
+            "type": "Payment",
+            "amount": 920,
             "drCr": "Dr"
           },
           {
@@ -83060,10 +85321,108 @@
             "drCr": "Dr"
           },
           {
+            "date": "5-Aug-26",
+            "voucherNo": 1240,
+            "type": "Payment",
+            "amount": 700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1213,
+            "type": "Payment",
+            "amount": 860,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1221,
+            "type": "Payment",
+            "amount": 360,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Aug-26",
+            "voucherNo": 1214,
+            "type": "Payment",
+            "amount": 810,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Aug-26",
+            "voucherNo": 1222,
+            "type": "Payment",
+            "amount": 1910,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1215,
+            "type": "Payment",
+            "amount": 1060,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1223,
+            "type": "Payment",
+            "amount": 920,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1232,
+            "type": "Payment",
+            "amount": 740,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1244,
+            "type": "Payment",
+            "amount": 1910,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1245,
+            "type": "Payment",
+            "amount": 1060,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1216,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1246,
+            "type": "Payment",
+            "amount": 740,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1247,
+            "type": "Payment",
+            "amount": 1060,
+            "drCr": "Dr"
+          },
+          {
             "date": "10-Aug-26",
             "voucherNo": 679,
             "type": "Payment",
             "amount": 110,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Aug-26",
+            "voucherNo": 1217,
+            "type": "Payment",
+            "amount": 1510,
             "drCr": "Dr"
           },
           {
@@ -83074,6 +85433,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "11-Aug-26",
+            "voucherNo": 1218,
+            "type": "Payment",
+            "amount": 300,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1254,
+            "type": "Payment",
+            "amount": 1510,
+            "drCr": "Dr"
+          },
+          {
             "date": "12-Aug-26",
             "voucherNo": 682,
             "type": "Payment",
@@ -83081,10 +85454,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "12-Aug-26",
+            "voucherNo": 1250,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
             "date": "13-Aug-26",
             "voucherNo": 686,
             "type": "Payment",
             "amount": 390,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Aug-26",
+            "voucherNo": 1251,
+            "type": "Payment",
+            "amount": 100,
             "drCr": "Dr"
           },
           {
@@ -83099,6 +85486,20 @@
             "voucherNo": 1199,
             "type": "Payment",
             "amount": 120,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1252,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1253,
+            "type": "Payment",
+            "amount": 100,
             "drCr": "Dr"
           },
           {
@@ -83127,6 +85528,13 @@
             "voucherNo": 708,
             "type": "Payment",
             "amount": 120,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Aug-26",
+            "voucherNo": 1224,
+            "type": "Payment",
+            "amount": 350,
             "drCr": "Dr"
           },
           {
@@ -83179,6 +85587,34 @@
             "drCr": "Dr"
           },
           {
+            "date": "28-Aug-26",
+            "voucherNo": 1233,
+            "type": "Payment",
+            "amount": 680,
+            "drCr": "Dr"
+          },
+          {
+            "date": "29-Aug-26",
+            "voucherNo": 1228,
+            "type": "Payment",
+            "amount": 680,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1229,
+            "type": "Payment",
+            "amount": 740,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1234,
+            "type": "Payment",
+            "amount": 680,
+            "drCr": "Dr"
+          },
+          {
             "date": "31-Aug-26",
             "voucherNo": 743,
             "type": "Payment",
@@ -83221,6 +85657,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "31-Aug-26",
+            "voucherNo": 1225,
+            "type": "Payment",
+            "amount": 340,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Sep-26",
+            "voucherNo": 758,
+            "type": "Payment",
+            "amount": 1348,
+            "drCr": "Dr"
+          },
+          {
             "date": "6-Sep-26",
             "voucherNo": 765,
             "type": "Payment",
@@ -83249,6 +85699,27 @@
             "drCr": "Dr"
           },
           {
+            "date": "9-Sep-26",
+            "voucherNo": 1351,
+            "type": "Payment",
+            "amount": 2570,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Sep-26",
+            "voucherNo": 1352,
+            "type": "Payment",
+            "amount": 2570,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Sep-26",
+            "voucherNo": 1353,
+            "type": "Payment",
+            "amount": 2570,
+            "drCr": "Dr"
+          },
+          {
             "date": "12-Sep-26",
             "voucherNo": 793,
             "type": "Payment",
@@ -83256,10 +85727,31 @@
             "drCr": "Dr"
           },
           {
+            "date": "12-Sep-26",
+            "voucherNo": 1354,
+            "type": "Payment",
+            "amount": 2570,
+            "drCr": "Dr"
+          },
+          {
             "date": "13-Sep-26",
             "voucherNo": 796,
             "type": "Payment",
             "amount": 1030,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Sep-26",
+            "voucherNo": 1355,
+            "type": "Payment",
+            "amount": 2570,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Sep-26",
+            "voucherNo": 1356,
+            "type": "Payment",
+            "amount": 2570,
             "drCr": "Dr"
           },
           {
@@ -83277,10 +85769,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "15-Sep-26",
+            "voucherNo": 1357,
+            "type": "Payment",
+            "amount": 2570,
+            "drCr": "Dr"
+          },
+          {
             "date": "16-Sep-26",
             "voucherNo": 818,
             "type": "Payment",
             "amount": 2010,
+            "drCr": "Dr"
+          },
+          {
+            "date": "16-Sep-26",
+            "voucherNo": 1358,
+            "type": "Payment",
+            "amount": 2570,
             "drCr": "Dr"
           },
           {
@@ -83298,10 +85804,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "17-Sep-26",
+            "voucherNo": 1359,
+            "type": "Payment",
+            "amount": 2570,
+            "drCr": "Dr"
+          },
+          {
             "date": "19-Sep-26",
             "voucherNo": 348,
             "type": "Purchase",
             "amount": 1530,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Sep-26",
+            "voucherNo": 1360,
+            "type": "Payment",
+            "amount": 480,
             "drCr": "Dr"
           },
           {
@@ -83326,10 +85846,45 @@
             "drCr": "Dr"
           },
           {
+            "date": "21-Sep-26",
+            "voucherNo": 1361,
+            "type": "Payment",
+            "amount": 480,
+            "drCr": "Dr"
+          },
+          {
             "date": "22-Sep-26",
             "voucherNo": 841,
             "type": "Payment",
             "amount": 240,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1362,
+            "type": "Payment",
+            "amount": 480,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Sep-26",
+            "voucherNo": 1364,
+            "type": "Payment",
+            "amount": 950,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Sep-26",
+            "voucherNo": 1365,
+            "type": "Payment",
+            "amount": 950,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Sep-26",
+            "voucherNo": 1366,
+            "type": "Payment",
+            "amount": 950,
             "drCr": "Dr"
           },
           {
@@ -83368,10 +85923,87 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Oct-26",
+            "voucherNo": 1372,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1403,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1432,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1368,
+            "type": "Payment",
+            "amount": 1300,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1373,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1404,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1433,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "3-Oct-26",
             "voucherNo": 917,
             "type": "Payment",
             "amount": 140,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1370,
+            "type": "Payment",
+            "amount": 140,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1374,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1405,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1434,
+            "type": "Payment",
+            "amount": 600,
             "drCr": "Dr"
           },
           {
@@ -83389,6 +86021,48 @@
             "drCr": "Dr"
           },
           {
+            "date": "4-Oct-26",
+            "voucherNo": 1375,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1406,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1435,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1376,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1407,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1436,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "6-Oct-26",
             "voucherNo": 924,
             "type": "Payment",
@@ -83403,10 +86077,73 @@
             "drCr": "Dr"
           },
           {
+            "date": "6-Oct-26",
+            "voucherNo": 1377,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1408,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1437,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "7-Oct-26",
             "voucherNo": 928,
             "type": "Payment",
             "amount": 700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1378,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1409,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1438,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1379,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1410,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1439,
+            "type": "Payment",
+            "amount": 600,
             "drCr": "Dr"
           },
           {
@@ -83438,6 +86175,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "9-Oct-26",
+            "voucherNo": 1411,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
             "date": "11-Oct-26",
             "voucherNo": 956,
             "type": "Payment",
@@ -83445,10 +86189,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "11-Oct-26",
+            "voucherNo": 1380,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Oct-26",
+            "voucherNo": 1412,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
             "date": "12-Oct-26",
             "voucherNo": 957,
             "type": "Payment",
             "amount": 1790,
+            "drCr": "Dr"
+          },
+          {
+            "date": "12-Oct-26",
+            "voucherNo": 1381,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "12-Oct-26",
+            "voucherNo": 1413,
+            "type": "Payment",
+            "amount": 2380,
             "drCr": "Dr"
           },
           {
@@ -83473,6 +86245,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "13-Oct-26",
+            "voucherNo": 1382,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Oct-26",
+            "voucherNo": 1414,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
             "date": "14-Oct-26",
             "voucherNo": 962,
             "type": "Payment",
@@ -83487,10 +86273,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "14-Oct-26",
+            "voucherNo": 1383,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Oct-26",
+            "voucherNo": 1415,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
             "date": "15-Oct-26",
             "voucherNo": 966,
             "type": "Payment",
             "amount": 960,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1384,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1416,
+            "type": "Payment",
+            "amount": 2380,
             "drCr": "Dr"
           },
           {
@@ -83501,10 +86315,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "16-Oct-26",
+            "voucherNo": 1385,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "16-Oct-26",
+            "voucherNo": 1417,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
             "date": "17-Oct-26",
             "voucherNo": 984,
             "type": "Payment",
             "amount": 2010,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Oct-26",
+            "voucherNo": 1386,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Oct-26",
+            "voucherNo": 1418,
+            "type": "Payment",
+            "amount": 2380,
             "drCr": "Dr"
           },
           {
@@ -83522,6 +86364,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "18-Oct-26",
+            "voucherNo": 1387,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "18-Oct-26",
+            "voucherNo": 1419,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
             "date": "19-Oct-26",
             "voucherNo": 987,
             "type": "Payment",
@@ -83536,6 +86392,34 @@
             "drCr": "Dr"
           },
           {
+            "date": "19-Oct-26",
+            "voucherNo": 1388,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Oct-26",
+            "voucherNo": 1420,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Oct-26",
+            "voucherNo": 1389,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Oct-26",
+            "voucherNo": 1421,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
             "date": "21-Oct-26",
             "voucherNo": 990,
             "type": "Payment",
@@ -83543,10 +86427,136 @@
             "drCr": "Dr"
           },
           {
+            "date": "21-Oct-26",
+            "voucherNo": 1390,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "21-Oct-26",
+            "voucherNo": 1422,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Oct-26",
+            "voucherNo": 1391,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Oct-26",
+            "voucherNo": 1423,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1392,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1424,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Oct-26",
+            "voucherNo": 1393,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Oct-26",
+            "voucherNo": 1425,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
             "date": "25-Oct-26",
             "voucherNo": 993,
             "type": "Payment",
             "amount": 950,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1394,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1426,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1395,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1427,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Oct-26",
+            "voucherNo": 1396,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Oct-26",
+            "voucherNo": 1428,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Oct-26",
+            "voucherNo": 1429,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "29-Oct-26",
+            "voucherNo": 1430,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1431,
+            "type": "Payment",
+            "amount": 2380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1440,
+            "type": "Payment",
+            "amount": 1104,
             "drCr": "Dr"
           },
           {
@@ -83767,10 +86777,45 @@
             "drCr": "Dr"
           },
           {
+            "date": "29-Nov-26",
+            "voucherNo": 1441,
+            "type": "Payment",
+            "amount": 1500,
+            "drCr": "Dr"
+          },
+          {
             "date": "30-Nov-26",
             "voucherNo": 1174,
             "type": "Payment",
             "amount": 680,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 1442,
+            "type": "Payment",
+            "amount": 700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1443,
+            "type": "Payment",
+            "amount": 390,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1445,
+            "type": "Payment",
+            "amount": 220,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1448,
+            "type": "Payment",
+            "amount": 250,
             "drCr": "Dr"
           }
         ]
@@ -83783,7 +86828,7 @@
       {
         "ledgerName": "Cash Discount",
         "openingBalance": 0,
-        "closingBalance": -120518,
+        "closingBalance": -125518,
         "entries": [
           {
             "date": "23-Jun-26",
@@ -83797,6 +86842,13 @@
             "voucherNo": 346,
             "type": "Journal",
             "amount": 19400,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1218,
+            "type": "Payment",
+            "amount": 5000,
             "drCr": "Dr"
           },
           {
@@ -84014,7 +87066,7 @@
       {
         "ledgerName": "Cash Discount Incentive",
         "openingBalance": 0,
-        "closingBalance": -27000,
+        "closingBalance": -30500,
         "entries": [
           {
             "date": "15-May-26",
@@ -84049,6 +87101,27 @@
             "voucherNo": 89,
             "type": "Journal",
             "amount": 6000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Aug-26",
+            "voucherNo": 1217,
+            "type": "Payment",
+            "amount": 250,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1254,
+            "type": "Payment",
+            "amount": 250,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Sep-26",
+            "voucherNo": 1350,
+            "type": "Payment",
+            "amount": 3000,
             "drCr": "Dr"
           },
           {
@@ -84245,7 +87318,7 @@
       {
         "ledgerName": "E.M.G. F/W, JK",
         "openingBalance": -22913,
-        "closingBalance": -20607,
+        "closingBalance": -21607,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -84489,7 +87562,7 @@
             "date": "23-Nov-26",
             "voucherNo": 1297,
             "type": "Receipt",
-            "amount": 5000,
+            "amount": 4000,
             "drCr": "Cr"
           }
         ]
@@ -84518,7 +87591,7 @@
       {
         "ledgerName": "HIRA FOOTWEAR, JK",
         "openingBalance": -31385,
-        "closingBalance": -32336,
+        "closingBalance": -31336,
         "entries": [
           {
             "date": "9-Apr-26",
@@ -84804,7 +87877,7 @@
             "date": "23-Nov-26",
             "voucherNo": 1297,
             "type": "Receipt",
-            "amount": 4000,
+            "amount": 5000,
             "drCr": "Cr"
           }
         ]
@@ -86933,7 +90006,7 @@
       {
         "ledgerName": "SRI MAJHIGOURI FANCY, KOTTAPETA",
         "openingBalance": -38577,
-        "closingBalance": -38205,
+        "closingBalance": -46665,
         "entries": [
           {
             "date": "3-Apr-26",
@@ -87326,6 +90399,13 @@
             "type": "Receipt",
             "amount": 5000,
             "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1658/26-27",
+            "type": "Tax Invoice",
+            "amount": 8460,
+            "drCr": "Dr"
           }
         ]
       },
@@ -87681,7 +90761,7 @@
       {
         "ledgerName": "D.SENAPATI, ANTAMADA",
         "openingBalance": -22238,
-        "closingBalance": -29035,
+        "closingBalance": -64496,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -87843,6 +90923,13 @@
             "type": "Receipt",
             "amount": 10000,
             "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": "1657/26-27",
+            "type": "Tax Invoice",
+            "amount": 35461,
+            "drCr": "Dr"
           }
         ]
       },
@@ -89339,7 +92426,7 @@
       {
         "ledgerName": "S.K.RAUTARAY, ANTAMADA",
         "openingBalance": -29573,
-        "closingBalance": -19196,
+        "closingBalance": -19481,
         "entries": [
           {
             "date": "13-Apr-26",
@@ -89514,6 +92601,13 @@
             "voucherNo": "1654/26-27",
             "type": "Tax Invoice",
             "amount": 3528,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": "1655/26-27",
+            "type": "Tax Invoice",
+            "amount": 285,
             "drCr": "Dr"
           }
         ]
@@ -98282,7 +101376,7 @@
       {
         "ledgerName": "Loading & Unloading Expenses",
         "openingBalance": 0,
-        "closingBalance": -6496,
+        "closingBalance": -13027,
         "entries": [
           {
             "date": "16-Apr-26",
@@ -98341,6 +101435,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "24-Aug-26",
+            "voucherNo": 1226,
+            "type": "Payment",
+            "amount": 250,
+            "drCr": "Dr"
+          },
+          {
             "date": "24-Sep-26",
             "voucherNo": 857,
             "type": "Payment",
@@ -98380,6 +101481,13 @@
             "voucherNo": 1172,
             "type": "Payment",
             "amount": 300,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": 1450,
+            "type": "Payment",
+            "amount": 6281,
             "drCr": "Dr"
           }
         ]
@@ -98455,7 +101563,7 @@
       {
         "ledgerName": "Owner Travel Exp",
         "openingBalance": 0,
-        "closingBalance": -1289075,
+        "closingBalance": -2195075,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -99385,7 +102493,7 @@
             "date": "21-Aug-26",
             "voucherNo": 709,
             "type": "Payment",
-            "amount": 6000,
+            "amount": 9500,
             "drCr": "Dr"
           },
           {
@@ -99459,6 +102567,510 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Sep-26",
+            "voucherNo": 1255,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Sep-26",
+            "voucherNo": 1256,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Sep-26",
+            "voucherNo": 1257,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Sep-26",
+            "voucherNo": 1258,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Sep-26",
+            "voucherNo": 1259,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Sep-26",
+            "voucherNo": 1260,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Sep-26",
+            "voucherNo": 1261,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Sep-26",
+            "voucherNo": 1262,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Sep-26",
+            "voucherNo": 1263,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Sep-26",
+            "voucherNo": 1264,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Sep-26",
+            "voucherNo": 1265,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "12-Sep-26",
+            "voucherNo": 1266,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Sep-26",
+            "voucherNo": 1267,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Sep-26",
+            "voucherNo": 1268,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Sep-26",
+            "voucherNo": 1269,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "16-Sep-26",
+            "voucherNo": 1270,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Sep-26",
+            "voucherNo": 1271,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "18-Sep-26",
+            "voucherNo": 1272,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Sep-26",
+            "voucherNo": 1273,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Sep-26",
+            "voucherNo": 1274,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "21-Sep-26",
+            "voucherNo": 1275,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Sep-26",
+            "voucherNo": 1276,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "23-Sep-26",
+            "voucherNo": 1277,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1278,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Sep-26",
+            "voucherNo": 1279,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Sep-26",
+            "voucherNo": 1280,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Sep-26",
+            "voucherNo": 1281,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Sep-26",
+            "voucherNo": 1282,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "29-Sep-26",
+            "voucherNo": 1283,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Sep-26",
+            "voucherNo": 1284,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1285,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1286,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1287,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1288,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1289,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1290,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1291,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1292,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Oct-26",
+            "voucherNo": 1293,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Oct-26",
+            "voucherNo": 1294,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Oct-26",
+            "voucherNo": 1295,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "12-Oct-26",
+            "voucherNo": 1296,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Oct-26",
+            "voucherNo": 1297,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Oct-26",
+            "voucherNo": 1298,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1299,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "16-Oct-26",
+            "voucherNo": 1300,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Oct-26",
+            "voucherNo": 1301,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "18-Oct-26",
+            "voucherNo": 1302,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Oct-26",
+            "voucherNo": 1303,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Oct-26",
+            "voucherNo": 1304,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "21-Oct-26",
+            "voucherNo": 1305,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Oct-26",
+            "voucherNo": 1306,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1307,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Oct-26",
+            "voucherNo": 1308,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1309,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1310,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Oct-26",
+            "voucherNo": 1311,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Oct-26",
+            "voucherNo": 1312,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "29-Oct-26",
+            "voucherNo": 1313,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1314,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "31-Oct-26",
+            "voucherNo": 1315,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Nov-26",
+            "voucherNo": 1316,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Nov-26",
+            "voucherNo": 1317,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Nov-26",
+            "voucherNo": 1318,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Nov-26",
+            "voucherNo": 1319,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Nov-26",
+            "voucherNo": 1320,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Nov-26",
+            "voucherNo": 1321,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Nov-26",
+            "voucherNo": 1322,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Nov-26",
+            "voucherNo": 1323,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Nov-26",
+            "voucherNo": 1324,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Nov-26",
+            "voucherNo": 1325,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Nov-26",
+            "voucherNo": 1326,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
             "date": "12-Nov-26",
             "voucherNo": 1060,
             "type": "Payment",
@@ -99466,10 +103078,171 @@
             "drCr": "Dr"
           },
           {
+            "date": "12-Nov-26",
+            "voucherNo": 1327,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Nov-26",
+            "voucherNo": 1328,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Nov-26",
+            "voucherNo": 1329,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Nov-26",
+            "voucherNo": 1330,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "16-Nov-26",
+            "voucherNo": 1331,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Nov-26",
+            "voucherNo": 1332,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
             "date": "18-Nov-26",
             "voucherNo": 1083,
             "type": "Payment",
             "amount": 5000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "18-Nov-26",
+            "voucherNo": 1333,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "18-Nov-26",
+            "voucherNo": 1334,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Nov-26",
+            "voucherNo": 1335,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Nov-26",
+            "voucherNo": 1336,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "21-Nov-26",
+            "voucherNo": 1337,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Nov-26",
+            "voucherNo": 1338,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "23-Nov-26",
+            "voucherNo": 1339,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Nov-26",
+            "voucherNo": 1340,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Nov-26",
+            "voucherNo": 1341,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Nov-26",
+            "voucherNo": 1342,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Nov-26",
+            "voucherNo": 1343,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Nov-26",
+            "voucherNo": 1344,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "29-Nov-26",
+            "voucherNo": 1345,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 1346,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Dec-26",
+            "voucherNo": 1347,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1348,
+            "type": "Payment",
+            "amount": 9500,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 1349,
+            "type": "Payment",
+            "amount": 9500,
             "drCr": "Dr"
           }
         ]
@@ -99545,7 +103318,7 @@
       {
         "ledgerName": "TEA,SNACKS & WATER EXPENSES",
         "openingBalance": 0,
-        "closingBalance": -33390,
+        "closingBalance": -57165,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -100465,8 +104238,36 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Aug-26",
+            "voucherNo": 1207,
+            "type": "Payment",
+            "amount": 60,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Aug-26",
+            "voucherNo": 1230,
+            "type": "Payment",
+            "amount": 220,
+            "drCr": "Dr"
+          },
+          {
             "date": "2-Aug-26",
             "voucherNo": 654,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1231,
+            "type": "Payment",
+            "amount": 220,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1237,
             "type": "Payment",
             "amount": 100,
             "drCr": "Dr"
@@ -100486,6 +104287,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "3-Aug-26",
+            "voucherNo": 1239,
+            "type": "Payment",
+            "amount": 60,
+            "drCr": "Dr"
+          },
+          {
             "date": "4-Aug-26",
             "voucherNo": 661,
             "type": "Payment",
@@ -100500,6 +104308,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "4-Aug-26",
+            "voucherNo": 1210,
+            "type": "Payment",
+            "amount": 140,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Aug-26",
+            "voucherNo": 1241,
+            "type": "Payment",
+            "amount": 140,
+            "drCr": "Dr"
+          },
+          {
             "date": "5-Aug-26",
             "voucherNo": 667,
             "type": "Payment",
@@ -100507,10 +104329,52 @@
             "drCr": "Dr"
           },
           {
+            "date": "5-Aug-26",
+            "voucherNo": 1211,
+            "type": "Payment",
+            "amount": 540,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1220,
+            "type": "Payment",
+            "amount": 60,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1240,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1243,
+            "type": "Payment",
+            "amount": 540,
+            "drCr": "Dr"
+          },
+          {
             "date": "6-Aug-26",
             "voucherNo": 670,
             "type": "Payment",
             "amount": 80,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1212,
+            "type": "Payment",
+            "amount": 130,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Aug-26",
+            "voucherNo": 1236,
+            "type": "Payment",
+            "amount": 60,
             "drCr": "Dr"
           },
           {
@@ -100528,6 +104392,34 @@
             "drCr": "Dr"
           },
           {
+            "date": "8-Aug-26",
+            "voucherNo": 1215,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1223,
+            "type": "Payment",
+            "amount": 140,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1232,
+            "type": "Payment",
+            "amount": 220,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1245,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
             "date": "9-Aug-26",
             "voucherNo": 677,
             "type": "Payment",
@@ -100542,10 +104434,45 @@
             "drCr": "Dr"
           },
           {
+            "date": "9-Aug-26",
+            "voucherNo": 1216,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1246,
+            "type": "Payment",
+            "amount": 220,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1247,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
             "date": "10-Aug-26",
             "voucherNo": 680,
             "type": "Payment",
             "amount": 50,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Aug-26",
+            "voucherNo": 1217,
+            "type": "Payment",
+            "amount": 80,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Aug-26",
+            "voucherNo": 1248,
+            "type": "Payment",
+            "amount": 540,
             "drCr": "Dr"
           },
           {
@@ -100556,6 +104483,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "11-Aug-26",
+            "voucherNo": 1218,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1254,
+            "type": "Payment",
+            "amount": 80,
+            "drCr": "Dr"
+          },
+          {
             "date": "12-Aug-26",
             "voucherNo": 685,
             "type": "Payment",
@@ -100563,10 +104504,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "12-Aug-26",
+            "voucherNo": 1250,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
             "date": "13-Aug-26",
             "voucherNo": 688,
             "type": "Payment",
             "amount": 50,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Aug-26",
+            "voucherNo": 1251,
+            "type": "Payment",
+            "amount": 580,
             "drCr": "Dr"
           },
           {
@@ -100581,6 +104536,20 @@
             "voucherNo": 1199,
             "type": "Payment",
             "amount": 200,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1252,
+            "type": "Payment",
+            "amount": 580,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1253,
+            "type": "Payment",
+            "amount": 580,
             "drCr": "Dr"
           },
           {
@@ -100654,6 +104623,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "24-Aug-26",
+            "voucherNo": 1226,
+            "type": "Payment",
+            "amount": 180,
+            "drCr": "Dr"
+          },
+          {
             "date": "26-Aug-26",
             "voucherNo": 735,
             "type": "Payment",
@@ -100689,10 +104665,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "28-Aug-26",
+            "voucherNo": 1233,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "29-Aug-26",
+            "voucherNo": 1228,
+            "type": "Payment",
+            "amount": 100,
+            "drCr": "Dr"
+          },
+          {
             "date": "30-Aug-26",
             "voucherNo": 741,
             "type": "Payment",
             "amount": 210,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1229,
+            "type": "Payment",
+            "amount": 220,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1234,
+            "type": "Payment",
+            "amount": 100,
             "drCr": "Dr"
           },
           {
@@ -100728,6 +104732,13 @@
             "voucherNo": 749,
             "type": "Payment",
             "amount": 50,
+            "drCr": "Dr"
+          },
+          {
+            "date": "31-Aug-26",
+            "voucherNo": 1225,
+            "type": "Payment",
+            "amount": 70,
             "drCr": "Dr"
           },
           {
@@ -100773,6 +104784,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "9-Sep-26",
+            "voucherNo": 1351,
+            "type": "Payment",
+            "amount": 160,
+            "drCr": "Dr"
+          },
+          {
             "date": "10-Sep-26",
             "voucherNo": 789,
             "type": "Payment",
@@ -100787,10 +104805,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "10-Sep-26",
+            "voucherNo": 1352,
+            "type": "Payment",
+            "amount": 160,
+            "drCr": "Dr"
+          },
+          {
             "date": "11-Sep-26",
             "voucherNo": 791,
             "type": "Payment",
             "amount": 60,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Sep-26",
+            "voucherNo": 1353,
+            "type": "Payment",
+            "amount": 160,
             "drCr": "Dr"
           },
           {
@@ -100801,6 +104833,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "12-Sep-26",
+            "voucherNo": 1354,
+            "type": "Payment",
+            "amount": 160,
+            "drCr": "Dr"
+          },
+          {
             "date": "13-Sep-26",
             "voucherNo": 796,
             "type": "Payment",
@@ -100808,10 +104847,31 @@
             "drCr": "Dr"
           },
           {
+            "date": "13-Sep-26",
+            "voucherNo": 1355,
+            "type": "Payment",
+            "amount": 160,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Sep-26",
+            "voucherNo": 1356,
+            "type": "Payment",
+            "amount": 160,
+            "drCr": "Dr"
+          },
+          {
             "date": "15-Sep-26",
             "voucherNo": 814,
             "type": "Payment",
             "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Sep-26",
+            "voucherNo": 1357,
+            "type": "Payment",
+            "amount": 160,
             "drCr": "Dr"
           },
           {
@@ -100829,10 +104889,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "16-Sep-26",
+            "voucherNo": 1358,
+            "type": "Payment",
+            "amount": 160,
+            "drCr": "Dr"
+          },
+          {
             "date": "17-Sep-26",
             "voucherNo": 821,
             "type": "Payment",
             "amount": 110,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Sep-26",
+            "voucherNo": 1359,
+            "type": "Payment",
+            "amount": 160,
             "drCr": "Dr"
           },
           {
@@ -100850,10 +104924,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "19-Sep-26",
+            "voucherNo": 1360,
+            "type": "Payment",
+            "amount": 145,
+            "drCr": "Dr"
+          },
+          {
             "date": "21-Sep-26",
             "voucherNo": 837,
             "type": "Payment",
             "amount": 70,
+            "drCr": "Dr"
+          },
+          {
+            "date": "21-Sep-26",
+            "voucherNo": 1361,
+            "type": "Payment",
+            "amount": 145,
             "drCr": "Dr"
           },
           {
@@ -100882,6 +104970,20 @@
             "voucherNo": 857,
             "type": "Payment",
             "amount": 180,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1362,
+            "type": "Payment",
+            "amount": 145,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Sep-26",
+            "voucherNo": 1363,
+            "type": "Payment",
+            "amount": 130,
             "drCr": "Dr"
           },
           {
@@ -100927,10 +105029,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Oct-26",
+            "voucherNo": 1372,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1403,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "2-Oct-26",
             "voucherNo": 916,
             "type": "Payment",
             "amount": 50,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1373,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1404,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -100948,10 +105078,45 @@
             "drCr": "Dr"
           },
           {
+            "date": "3-Oct-26",
+            "voucherNo": 1370,
+            "type": "Payment",
+            "amount": 50,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1374,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1405,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "4-Oct-26",
             "voucherNo": 920,
             "type": "Payment",
             "amount": 50,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1375,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1406,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -100962,10 +105127,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "5-Oct-26",
+            "voucherNo": 1376,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1407,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "6-Oct-26",
             "voucherNo": 924,
             "type": "Payment",
             "amount": 40,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1377,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1408,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -100990,10 +105183,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "7-Oct-26",
+            "voucherNo": 1378,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Oct-26",
+            "voucherNo": 1409,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "8-Oct-26",
             "voucherNo": 953,
             "type": "Payment",
             "amount": 120,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1379,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1410,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101011,10 +105232,31 @@
             "drCr": "Dr"
           },
           {
+            "date": "9-Oct-26",
+            "voucherNo": 1411,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "11-Oct-26",
             "voucherNo": 956,
             "type": "Payment",
             "amount": 75,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Oct-26",
+            "voucherNo": 1380,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Oct-26",
+            "voucherNo": 1412,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101025,10 +105267,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "12-Oct-26",
+            "voucherNo": 1381,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "12-Oct-26",
+            "voucherNo": 1413,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "13-Oct-26",
             "voucherNo": 960,
             "type": "Payment",
             "amount": 130,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Oct-26",
+            "voucherNo": 1382,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Oct-26",
+            "voucherNo": 1414,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101046,10 +105316,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "14-Oct-26",
+            "voucherNo": 1383,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Oct-26",
+            "voucherNo": 1415,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "15-Oct-26",
             "voucherNo": 966,
             "type": "Payment",
             "amount": 295,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1384,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1416,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101060,10 +105358,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "16-Oct-26",
+            "voucherNo": 1385,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "16-Oct-26",
+            "voucherNo": 1417,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "17-Oct-26",
             "voucherNo": 984,
             "type": "Payment",
             "amount": 380,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Oct-26",
+            "voucherNo": 1386,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Oct-26",
+            "voucherNo": 1418,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101081,10 +105407,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "18-Oct-26",
+            "voucherNo": 1387,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "18-Oct-26",
+            "voucherNo": 1419,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "19-Oct-26",
             "voucherNo": 988,
             "type": "Payment",
             "amount": 145,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Oct-26",
+            "voucherNo": 1388,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Oct-26",
+            "voucherNo": 1420,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101095,6 +105449,20 @@
             "drCr": "Dr"
           },
           {
+            "date": "20-Oct-26",
+            "voucherNo": 1389,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Oct-26",
+            "voucherNo": 1421,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "21-Oct-26",
             "voucherNo": 990,
             "type": "Payment",
@@ -101102,10 +105470,94 @@
             "drCr": "Dr"
           },
           {
+            "date": "21-Oct-26",
+            "voucherNo": 1390,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "21-Oct-26",
+            "voucherNo": 1422,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Oct-26",
+            "voucherNo": 1391,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Oct-26",
+            "voucherNo": 1423,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1392,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1424,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "24-Oct-26",
             "voucherNo": 992,
             "type": "Payment",
             "amount": 130,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Oct-26",
+            "voucherNo": 1393,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Oct-26",
+            "voucherNo": 1425,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1394,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1426,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1395,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1427,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101123,10 +105575,31 @@
             "drCr": "Dr"
           },
           {
+            "date": "27-Oct-26",
+            "voucherNo": 1396,
+            "type": "Payment",
+            "amount": 280,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Oct-26",
+            "voucherNo": 1428,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "28-Oct-26",
             "voucherNo": 1000,
             "type": "Payment",
             "amount": 230,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Oct-26",
+            "voucherNo": 1429,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101137,10 +105610,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "29-Oct-26",
+            "voucherNo": 1430,
+            "type": "Payment",
+            "amount": 210,
+            "drCr": "Dr"
+          },
+          {
             "date": "30-Oct-26",
             "voucherNo": 1002,
             "type": "Payment",
             "amount": 180,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1431,
+            "type": "Payment",
+            "amount": 210,
             "drCr": "Dr"
           },
           {
@@ -101333,10 +105820,52 @@
             "drCr": "Dr"
           },
           {
+            "date": "29-Nov-26",
+            "voucherNo": 1441,
+            "type": "Payment",
+            "amount": 150,
+            "drCr": "Dr"
+          },
+          {
             "date": "30-Nov-26",
             "voucherNo": 1174,
             "type": "Payment",
             "amount": 100,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 1442,
+            "type": "Payment",
+            "amount": 80,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Dec-26",
+            "voucherNo": 1445,
+            "type": "Payment",
+            "amount": 120,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 1446,
+            "type": "Payment",
+            "amount": 310,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1447,
+            "type": "Payment",
+            "amount": 70,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1448,
+            "type": "Payment",
+            "amount": 70,
             "drCr": "Dr"
           }
         ]
@@ -101350,7 +105879,7 @@
       {
         "ledgerName": "TRAVELLING EXPENSES",
         "openingBalance": 0,
-        "closingBalance": -303173.75,
+        "closingBalance": -411163.75,
         "entries": [
           {
             "date": "7-Apr-26",
@@ -101822,10 +106351,45 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Aug-26",
+            "voucherNo": 1206,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Aug-26",
+            "voucherNo": 1219,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Aug-26",
+            "voucherNo": 1230,
+            "type": "Payment",
+            "amount": 750,
+            "drCr": "Dr"
+          },
+          {
             "date": "2-Aug-26",
             "voucherNo": 654,
             "type": "Payment",
             "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1208,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Aug-26",
+            "voucherNo": 1231,
+            "type": "Payment",
+            "amount": 750,
             "drCr": "Dr"
           },
           {
@@ -101839,7 +106403,7 @@
             "date": "4-Aug-26",
             "voucherNo": 663,
             "type": "Payment",
-            "amount": 600,
+            "amount": 6000,
             "drCr": "Dr"
           },
           {
@@ -101850,10 +106414,59 @@
             "drCr": "Dr"
           },
           {
+            "date": "5-Aug-26",
+            "voucherNo": 1211,
+            "type": "Payment",
+            "amount": 420,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Aug-26",
+            "voucherNo": 1243,
+            "type": "Payment",
+            "amount": 420,
+            "drCr": "Dr"
+          },
+          {
             "date": "6-Aug-26",
             "voucherNo": 1195,
             "type": "Payment",
             "amount": 5600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1213,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1221,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Aug-26",
+            "voucherNo": 1242,
+            "type": "Payment",
+            "amount": 5600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "7-Aug-26",
+            "voucherNo": 1236,
+            "type": "Payment",
+            "amount": 750,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Aug-26",
+            "voucherNo": 1232,
+            "type": "Payment",
+            "amount": 750,
             "drCr": "Dr"
           },
           {
@@ -101885,6 +106498,41 @@
             "drCr": "Dr"
           },
           {
+            "date": "9-Aug-26",
+            "voucherNo": 1216,
+            "type": "Payment",
+            "amount": 420,
+            "drCr": "Dr"
+          },
+          {
+            "date": "9-Aug-26",
+            "voucherNo": 1246,
+            "type": "Payment",
+            "amount": 750,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Aug-26",
+            "voucherNo": 1248,
+            "type": "Payment",
+            "amount": 420,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1218,
+            "type": "Payment",
+            "amount": 2000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Aug-26",
+            "voucherNo": 1249,
+            "type": "Payment",
+            "amount": 5600,
+            "drCr": "Dr"
+          },
+          {
             "date": "12-Aug-26",
             "voucherNo": 684,
             "type": "Payment",
@@ -101892,10 +106540,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "12-Aug-26",
+            "voucherNo": 1250,
+            "type": "Payment",
+            "amount": 420,
+            "drCr": "Dr"
+          },
+          {
             "date": "13-Aug-26",
             "voucherNo": 1197,
             "type": "Payment",
             "amount": 2800,
+            "drCr": "Dr"
+          },
+          {
+            "date": "13-Aug-26",
+            "voucherNo": 1251,
+            "type": "Payment",
+            "amount": 420,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1252,
+            "type": "Payment",
+            "amount": 420,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Aug-26",
+            "voucherNo": 1253,
+            "type": "Payment",
+            "amount": 420,
             "drCr": "Dr"
           },
           {
@@ -101938,6 +106614,13 @@
             "voucherNo": 1202,
             "type": "Payment",
             "amount": 6800,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Aug-26",
+            "voucherNo": 1224,
+            "type": "Payment",
+            "amount": 2200,
             "drCr": "Dr"
           },
           {
@@ -102008,6 +106691,13 @@
             "voucherNo": 741,
             "type": "Payment",
             "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Aug-26",
+            "voucherNo": 1229,
+            "type": "Payment",
+            "amount": 750,
             "drCr": "Dr"
           },
           {
@@ -102102,6 +106792,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "24-Sep-26",
+            "voucherNo": 1363,
+            "type": "Payment",
+            "amount": 1220,
+            "drCr": "Dr"
+          },
+          {
             "date": "25-Sep-26",
             "voucherNo": 858,
             "type": "Payment",
@@ -102109,8 +106806,29 @@
             "drCr": "Dr"
           },
           {
+            "date": "25-Sep-26",
+            "voucherNo": 1364,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Sep-26",
+            "voucherNo": 1365,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "27-Sep-26",
             "voucherNo": 881,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Sep-26",
+            "voucherNo": 1366,
             "type": "Payment",
             "amount": 600,
             "drCr": "Dr"
@@ -102137,6 +106855,34 @@
             "drCr": "Dr"
           },
           {
+            "date": "1-Oct-26",
+            "voucherNo": 1367,
+            "type": "Payment",
+            "amount": 750,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1371,
+            "type": "Payment",
+            "amount": 4600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1372,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "1-Oct-26",
+            "voucherNo": 1397,
+            "type": "Payment",
+            "amount": 6300,
+            "drCr": "Dr"
+          },
+          {
             "date": "2-Oct-26",
             "voucherNo": 916,
             "type": "Payment",
@@ -102144,8 +106890,57 @@
             "drCr": "Dr"
           },
           {
+            "date": "2-Oct-26",
+            "voucherNo": 1373,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "2-Oct-26",
+            "voucherNo": 1398,
+            "type": "Payment",
+            "amount": 6300,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1369,
+            "type": "Payment",
+            "amount": 8900,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Oct-26",
+            "voucherNo": 1374,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "4-Oct-26",
             "voucherNo": 920,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Oct-26",
+            "voucherNo": 1375,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Oct-26",
+            "voucherNo": 1376,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Oct-26",
+            "voucherNo": 1377,
             "type": "Payment",
             "amount": 600,
             "drCr": "Dr"
@@ -102158,10 +106953,45 @@
             "drCr": "Dr"
           },
           {
+            "date": "7-Oct-26",
+            "voucherNo": 1378,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "8-Oct-26",
             "voucherNo": 953,
             "type": "Payment",
             "amount": 750,
+            "drCr": "Dr"
+          },
+          {
+            "date": "8-Oct-26",
+            "voucherNo": 1379,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "10-Oct-26",
+            "voucherNo": 1400,
+            "type": "Payment",
+            "amount": 6300,
+            "drCr": "Dr"
+          },
+          {
+            "date": "11-Oct-26",
+            "voucherNo": 1380,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "12-Oct-26",
+            "voucherNo": 1381,
+            "type": "Payment",
+            "amount": 600,
             "drCr": "Dr"
           },
           {
@@ -102172,10 +107002,24 @@
             "drCr": "Dr"
           },
           {
+            "date": "13-Oct-26",
+            "voucherNo": 1382,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "14-Oct-26",
             "voucherNo": 962,
             "type": "Payment",
             "amount": 1200,
+            "drCr": "Dr"
+          },
+          {
+            "date": "14-Oct-26",
+            "voucherNo": 1383,
+            "type": "Payment",
+            "amount": 600,
             "drCr": "Dr"
           },
           {
@@ -102186,8 +107030,50 @@
             "drCr": "Dr"
           },
           {
+            "date": "15-Oct-26",
+            "voucherNo": 1384,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Oct-26",
+            "voucherNo": 1401,
+            "type": "Payment",
+            "amount": 6300,
+            "drCr": "Dr"
+          },
+          {
             "date": "16-Oct-26",
             "voucherNo": 983,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "16-Oct-26",
+            "voucherNo": 1385,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "17-Oct-26",
+            "voucherNo": 1386,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "18-Oct-26",
+            "voucherNo": 1387,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "19-Oct-26",
+            "voucherNo": 1388,
             "type": "Payment",
             "amount": 600,
             "drCr": "Dr"
@@ -102197,6 +107083,34 @@
             "voucherNo": 989,
             "type": "Payment",
             "amount": 2700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "20-Oct-26",
+            "voucherNo": 1389,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "21-Oct-26",
+            "voucherNo": 1390,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Oct-26",
+            "voucherNo": 1391,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "23-Oct-26",
+            "voucherNo": 1392,
+            "type": "Payment",
+            "amount": 600,
             "drCr": "Dr"
           },
           {
@@ -102214,6 +107128,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "24-Oct-26",
+            "voucherNo": 1393,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
             "date": "25-Oct-26",
             "voucherNo": 993,
             "type": "Payment",
@@ -102221,10 +107142,38 @@
             "drCr": "Dr"
           },
           {
+            "date": "25-Oct-26",
+            "voucherNo": 1394,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "25-Oct-26",
+            "voucherNo": 1402,
+            "type": "Payment",
+            "amount": 6300,
+            "drCr": "Dr"
+          },
+          {
             "date": "26-Oct-26",
             "voucherNo": 995,
             "type": "Payment",
             "amount": 6400,
+            "drCr": "Dr"
+          },
+          {
+            "date": "26-Oct-26",
+            "voucherNo": 1395,
+            "type": "Payment",
+            "amount": 600,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Oct-26",
+            "voucherNo": 1396,
+            "type": "Payment",
+            "amount": 600,
             "drCr": "Dr"
           },
           {
@@ -102239,6 +107188,13 @@
             "voucherNo": 1002,
             "type": "Payment",
             "amount": 870,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Oct-26",
+            "voucherNo": 1399,
+            "type": "Payment",
+            "amount": 6300,
             "drCr": "Dr"
           },
           {
@@ -102330,6 +107286,20 @@
             "voucherNo": 1164,
             "type": "Payment",
             "amount": 750,
+            "drCr": "Dr"
+          },
+          {
+            "date": "29-Nov-26",
+            "voucherNo": 1441,
+            "type": "Payment",
+            "amount": 4350,
+            "drCr": "Dr"
+          },
+          {
+            "date": "4-Dec-26",
+            "voucherNo": 1447,
+            "type": "Payment",
+            "amount": 1910,
             "drCr": "Dr"
           }
         ]
@@ -103794,7 +108764,7 @@
       {
         "ledgerName": "PURCHASE@GST",
         "openingBalance": 0,
-        "closingBalance": -37661594.52,
+        "closingBalance": -37741594.52,
         "entries": []
       },
       {
@@ -106778,15 +111748,22 @@
             "drCr": "Cr"
           },
           {
-            "date": "3-Dec-26",
+            "date": "30-Nov-26",
             "voucherNo": 545,
+            "type": "Purchase",
+            "amount": 0,
+            "drCr": "Cr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 546,
             "type": "Purchase",
             "amount": 0.14,
             "drCr": "Dr"
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 546,
+            "voucherNo": 547,
             "type": "Purchase",
             "amount": 0.1,
             "drCr": "Cr"
@@ -106961,7 +111938,7 @@
       {
         "ledgerName": "BISWANATH BEHERA, RAYAGADA",
         "openingBalance": -79326,
-        "closingBalance": -111457,
+        "closingBalance": -106457,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -108593,6 +113570,13 @@
             "type": "Receipt",
             "amount": 5000,
             "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": 1376,
+            "type": "Receipt",
+            "amount": 5000,
+            "drCr": "Cr"
           }
         ]
       },
@@ -108617,7 +113601,7 @@
       {
         "ledgerName": "DAMBURU, RAYAGADA",
         "openingBalance": -116581,
-        "closingBalance": -176172,
+        "closingBalance": -153172,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -110795,6 +115779,27 @@
             "type": "Receipt",
             "amount": 8000,
             "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1373,
+            "type": "Receipt",
+            "amount": 8000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1375,
+            "type": "Receipt",
+            "amount": 7000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": 1376,
+            "type": "Receipt",
+            "amount": 8000,
+            "drCr": "Cr"
           }
         ]
       },
@@ -111426,7 +116431,7 @@
       {
         "ledgerName": "ESWAR BEHERA, RAYAGADA",
         "openingBalance": -19501,
-        "closingBalance": -40353,
+        "closingBalance": -37353,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -112421,6 +117426,27 @@
             "type": "Receipt",
             "amount": 1000,
             "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1373,
+            "type": "Receipt",
+            "amount": 1000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1375,
+            "type": "Receipt",
+            "amount": 1000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": 1376,
+            "type": "Receipt",
+            "amount": 1000,
+            "drCr": "Cr"
           }
         ]
       },
@@ -112433,7 +117459,7 @@
       {
         "ledgerName": "Fashion F/w, TCR, Rayagada",
         "openingBalance": -9581,
-        "closingBalance": -38152,
+        "closingBalance": -32758,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -112672,13 +117698,27 @@
             "type": "Tax Invoice",
             "amount": 3542,
             "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1374,
+            "type": "Receipt",
+            "amount": 5000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 418,
+            "type": "Journal",
+            "amount": 394,
+            "drCr": "Cr"
           }
         ]
       },
       {
         "ledgerName": "GANDHI BEHERA, RAYAGADA",
         "openingBalance": -29889,
-        "closingBalance": -57459,
+        "closingBalance": -55459,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -113679,6 +118719,13 @@
             "voucherNo": 1368,
             "type": "Receipt",
             "amount": 1000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1375,
+            "type": "Receipt",
+            "amount": 2000,
             "drCr": "Cr"
           }
         ]
@@ -114704,7 +119751,7 @@
       {
         "ledgerName": "JANVI COLLECTION, RAYAGADA",
         "openingBalance": -27832,
-        "closingBalance": -15936,
+        "closingBalance": -15436,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -115367,6 +120414,13 @@
           {
             "date": "4-Dec-26",
             "voucherNo": 1369,
+            "type": "Receipt",
+            "amount": 500,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": 1376,
             "type": "Receipt",
             "amount": 500,
             "drCr": "Cr"
@@ -116253,7 +121307,7 @@
       {
         "ledgerName": "NEW RENUKA AGENCY",
         "openingBalance": 5937,
-        "closingBalance": -141300,
+        "closingBalance": -134500,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -117737,6 +122791,27 @@
             "voucherNo": 1368,
             "type": "Receipt",
             "amount": 1200,
+            "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1373,
+            "type": "Receipt",
+            "amount": 3300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1375,
+            "type": "Receipt",
+            "amount": 2000,
+            "drCr": "Cr"
+          },
+          {
+            "date": "7-Dec-26",
+            "voucherNo": 1376,
+            "type": "Receipt",
+            "amount": 1500,
             "drCr": "Cr"
           }
         ]
@@ -121437,20 +126512,13 @@
       {
         "ledgerName": "Retal Meet Expesnces 15.12.2026",
         "openingBalance": 0,
-        "closingBalance": -211204,
+        "closingBalance": -131204,
         "entries": [
           {
             "date": "23-Nov-26",
             "voucherNo": 1091,
             "type": "Payment",
             "amount": 20000,
-            "drCr": "Dr"
-          },
-          {
-            "date": "25-Nov-26",
-            "voucherNo": 1098,
-            "type": "Payment",
-            "amount": 80000,
             "drCr": "Dr"
           },
           {
@@ -121504,7 +126572,7 @@
       {
         "ledgerName": "SALE@GST",
         "openingBalance": 0,
-        "closingBalance": 41871780.96,
+        "closingBalance": 41957477.11,
         "entries": []
       },
       {
@@ -121681,7 +126749,7 @@
       {
         "ledgerName": "ANKISH, STAFF RGDA",
         "openingBalance": 0,
-        "closingBalance": -8704,
+        "closingBalance": -12944,
         "entries": [
           {
             "date": "12-Jul-26",
@@ -121814,6 +126882,20 @@
             "voucherNo": "1563/26-27",
             "type": "Tax Invoice",
             "amount": 244,
+            "drCr": "Dr"
+          },
+          {
+            "date": "3-Dec-26",
+            "voucherNo": 1446,
+            "type": "Payment",
+            "amount": 1000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1449,
+            "type": "Payment",
+            "amount": 3240,
             "drCr": "Dr"
           }
         ]
@@ -122351,7 +127433,7 @@
       {
         "ledgerName": "Binati Kadraka,Staff",
         "openingBalance": -86,
-        "closingBalance": -9667,
+        "closingBalance": -11767,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -122484,6 +127566,13 @@
             "voucherNo": 1027,
             "type": "Payment",
             "amount": 5700,
+            "drCr": "Dr"
+          },
+          {
+            "date": "6-Dec-26",
+            "voucherNo": 1449,
+            "type": "Payment",
+            "amount": 2100,
             "drCr": "Dr"
           }
         ]
@@ -123164,7 +128253,7 @@
       {
         "ledgerName": "K KAMASKHI,STAFF RGDA",
         "openingBalance": 304,
-        "closingBalance": -2753,
+        "closingBalance": -7753,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -123304,6 +128393,13 @@
             "voucherNo": 1027,
             "type": "Payment",
             "amount": 6000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1448,
+            "type": "Payment",
+            "amount": 5000,
             "drCr": "Dr"
           }
         ]
@@ -124456,7 +129552,7 @@
       {
         "ledgerName": "SRIDEVI, STAFF RGDA",
         "openingBalance": -2125,
-        "closingBalance": 0,
+        "closingBalance": -5000,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -124604,6 +129700,13 @@
             "type": "Journal",
             "amount": 4917,
             "drCr": "Cr"
+          },
+          {
+            "date": "5-Dec-26",
+            "voucherNo": 1448,
+            "type": "Payment",
+            "amount": 5000,
+            "drCr": "Dr"
           }
         ]
       },
@@ -128607,6 +133710,27 @@
         ]
       },
       {
+        "ledgerName": "SHRI SHYAM TRADERS (RM)",
+        "openingBalance": 0,
+        "closingBalance": 14400,
+        "entries": [
+          {
+            "date": "25-Nov-26",
+            "voucherNo": 1098,
+            "type": "Payment",
+            "amount": 80000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "30-Nov-26",
+            "voucherNo": 545,
+            "type": "Purchase",
+            "amount": 94400,
+            "drCr": "Cr"
+          }
+        ]
+      },
+      {
         "ledgerName": "SHUBHAM SALES (BAJAJ)",
         "openingBalance": 0,
         "closingBalance": 0,
@@ -129454,14 +134578,14 @@
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 545,
+            "voucherNo": 546,
             "type": "Purchase",
             "amount": 102523,
             "drCr": "Cr"
           },
           {
             "date": "3-Dec-26",
-            "voucherNo": 546,
+            "voucherNo": 547,
             "type": "Purchase",
             "amount": 45296,
             "drCr": "Cr"
