@@ -1,7 +1,7 @@
 [
   {
     "groupName": "_META_DATA_",
-    "lastSync": "2026-12-18T14:55:31.518Z",
+    "lastSync": "2026-12-18T14:56:58.326Z",
     "ledgers": []
   },
   {
@@ -10,7 +10,7 @@
       {
         "ledgerName": "Profit & Loss A/c",
         "openingBalance": 11242739.04,
-        "closingBalance": 9271964.8,
+        "closingBalance": 9272714.8,
         "entries": [],
         "partyType": "wholesaler",
         "creditStatus": "normal",
@@ -948,7 +948,7 @@
       {
         "ledgerName": "JAYA LAXMI FOOTWEAR, MAKKUA",
         "openingBalance": 0,
-        "closingBalance": 153,
+        "closingBalance": -597,
         "entries": [
           {
             "date": "17-Apr-26",
@@ -1353,7 +1353,7 @@
             "date": "18-Dec-26",
             "voucherNo": "1736/26-27",
             "type": "Tax Invoice",
-            "amount": 33911,
+            "amount": 34661,
             "drCr": "Dr"
           }
         ]
@@ -71104,7 +71104,7 @@
       {
         "ledgerName": "PACKING & TRANSPORTATING EXPENSES",
         "openingBalance": 0,
-        "closingBalance": 152650,
+        "closingBalance": 153400,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -74135,6 +74135,13 @@
             "voucherNo": "1734/26-27",
             "type": "Tax Invoice",
             "amount": 600,
+            "drCr": "Cr"
+          },
+          {
+            "date": "18-Dec-26",
+            "voucherNo": "1736/26-27",
+            "type": "Tax Invoice",
+            "amount": 750,
             "drCr": "Cr"
           }
         ]
