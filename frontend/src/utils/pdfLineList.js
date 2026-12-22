@@ -119,10 +119,13 @@ const fmtINR = (val) => {
   return `\u20B9 ${Math.round(Math.abs(val)).toLocaleString('en-IN')}`;
 };
 
-const formatBalance = (val) => {
+const formatBalance = (val, hideMinus = false) => {
   if (Math.abs(val) < 0.5) return "-";
   const amt = Math.round(Math.abs(val));
-  // val < 0 is Debit (they owe us), so positive. val > 0 is Credit (we owe them), so negative.
+  // val < 0 is Debit (they owe us), so positive. val > 0 is Credit (we owe them), so negative (or ↑ arrow in detailed mode).
+  if (hideMinus) {
+    return `\u20B9 ${amt}`;
+  }
   return val < 0 ? `\u20B9 ${amt}` : `-\u20B9 ${amt}`;
 };
 
@@ -140,6 +143,7 @@ const formatBalance = (val) => {
  */
 export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData, options = {}) => {
   const style = options.style || 'classic';
+  const isDetailed = style === 'detailed';
   const isItemized = style === 'detailed' || style === 'extra_detailed';
   const isExtraDetailed = style === 'extra_detailed';
 
@@ -269,10 +273,12 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData,
           periodData.push({
             partyName: ledger.ledgerName,
             lineName: line,
-            opening: formatBalance(openingBalanceRaw),
+            opening: formatBalance(openingBalanceRaw, isDetailed),
             credit: periodCr >= 0.5 ? `\u20B9 ${Math.round(periodCr)}` : "-",
             debit: periodDr >= 0.5 ? `\u20B9 ${Math.round(periodDr)}` : "-",
-            closing: formatBalance(closingBalanceRaw),
+            closing: formatBalance(closingBalanceRaw, isDetailed),
+            openingBalanceRaw,
+            closingBalanceRaw,
             // Detailed / Extra Detailed mode data
             billEntries,
             paymentEntries,
@@ -476,9 +482,51 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData,
           _billCount: d.billEntries.length,
           _paymentCount: d.paymentEntries.length,
           _periodDr: d.periodDr,
-          _periodCr: d.periodCr
+          _periodCr: d.periodCr,
+          _openingRaw: d.openingBalanceRaw,
+          _closingRaw: d.closingBalanceRaw
         };
       });
+
+      // Grand totals for Detailed mode footer row
+      const totalOpeningRaw = periodData.reduce((sum, d) => sum + (d.openingBalanceRaw || 0), 0);
+      const totalPeriodDr = periodData.reduce((sum, d) => sum + (d.periodDr || 0), 0);
+      const totalPeriodCr = periodData.reduce((sum, d) => sum + (d.periodCr || 0), 0);
+      const totalClosingRaw = periodData.reduce((sum, d) => sum + (d.closingBalanceRaw || 0), 0);
+
+      const formatFootINR = (val) => {
+        if (Math.abs(val) < 0.5) return "-";
+        return `\u20B9 ${Math.round(Math.abs(val)).toLocaleString('en-IN')}`;
+      };
+
+      const footRows = (isDetailed && periodData.length > 0)
+        ? [[
+            { content: `TOTAL (${periodData.length} ${periodData.length === 1 ? 'Party' : 'Parties'})`, styles: { halign: 'left' } },
+            { content: formatFootINR(totalOpeningRaw), styles: { halign: 'right' } },
+            { content: formatFootINR(totalPeriodDr), styles: { halign: 'right' } },
+            { content: formatFootINR(totalPeriodCr), styles: { halign: 'right' } },
+            { content: formatFootINR(totalClosingRaw), styles: { halign: 'right' } },
+            { content: '', styles: { halign: 'center' } },
+            { content: '', styles: { halign: 'center' } }
+          ]]
+        : undefined;
+
+      // Crisp vector upward arrow drawn in pure black (reliable in B&W print regardless of font glyph support)
+      const drawUpArrow = (cx, cy, arrowHeight = 5.2, color = [0, 0, 0]) => {
+        const halfH = arrowHeight / 2;
+        const headW = arrowHeight * 0.36;
+        const headH = arrowHeight * 0.44;
+        doc.setDrawColor(color[0], color[1], color[2]);
+        doc.setFillColor(color[0], color[1], color[2]);
+        doc.setLineWidth(Math.max(0.6, arrowHeight * 0.17));
+        doc.line(cx, cy + halfH, cx, cy - halfH + headH - 0.3);
+        doc.triangle(
+          cx, cy - halfH,
+          cx - headW, cy - halfH + headH,
+          cx + headW, cy - halfH + headH,
+          'F'
+        );
+      };
 
       const drawCellTotal = (data, totalAmount) => {
         const totalText = `Total: \u20B9${Math.round(totalAmount).toLocaleString('en-IN')}`;
@@ -500,6 +548,8 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData,
       autoTable(doc, {
         columns: tableColumns,
         body: tableRows,
+        foot: footRows,
+        showFoot: 'lastPage',
         startY: tableStartY,
         rowPageBreak: 'avoid',
         theme: 'grid',
@@ -519,6 +569,16 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData,
           halign: 'center',
           fontSize: 8,
           cellPadding: { top: 2, right: 2.5, bottom: 2, left: 2.5 }
+        },
+        footStyles: {
+          fillColor: [230, 230, 230],
+          textColor: [0, 0, 0],
+          fontStyle: 'bold',
+          fontSize: 7.5,
+          valign: 'middle',
+          lineColor: [80, 80, 80],
+          lineWidth: 0.6,
+          cellPadding: { top: 4, right: 2.5, bottom: 4, left: 2.5 }
         },
         columnStyles: {
           partyName: { cellWidth: isExtraDetailed ? 148 : (isItemized ? 154 : 168), fontStyle: 'bold', textColor: [0, 0, 0], fontSize: 8.5 },
@@ -545,6 +605,26 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData,
             if (rowData && (rowData._city || (isExtraDetailed && rowData.isBadDebt))) {
               // Extra space at bottom of cell for city and/or bad debt tag sub-line
               data.cell.styles.cellPadding = { top: 2, right: 2.5, bottom: 8, left: 2.5 };
+            }
+          }
+          if (data.section === 'foot' && isDetailed) {
+            data.cell.styles.valign = 'middle';
+            const key = data.column.dataKey;
+            if (key === 'opening' || key === 'closing') {
+              const txt = Array.isArray(data.cell.text) ? data.cell.text.join('') : String(data.cell.text || '');
+              data.cell.styles.fontSize = txt.length > 10 ? 6 : (txt.length > 8 ? 6.5 : 7);
+            } else if (key === 'debit' || key === 'credit') {
+              const txt = Array.isArray(data.cell.text) ? data.cell.text.join('') : String(data.cell.text || '');
+              data.cell.styles.fontSize = txt.length > 11 ? 6.5 : 7.5;
+            }
+          }
+          if (isDetailed && data.section === 'body' && (data.column.dataKey === 'opening' || data.column.dataKey === 'closing')) {
+            const rowData = tableRows[data.row.index];
+            if (rowData) {
+              const rawVal = data.column.dataKey === 'opening' ? rowData._openingRaw : rowData._closingRaw;
+              if (Math.abs(rawVal) >= 100000) {
+                data.cell.styles.fontSize = Math.abs(rawVal) >= 1000000 ? 6.5 : 7;
+              }
             }
           }
           if (isItemized && data.section === 'body') {
@@ -624,6 +704,38 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData,
             }
           }
 
+          // In Detailed mode, draw crisp upward arrow if we owe the party (rawVal >= 0.5) on body & total rows
+          if (isDetailed && (data.section === 'body' || data.section === 'foot')) {
+            const key = data.column.dataKey;
+            if (key === 'opening' || key === 'closing') {
+              let rawVal = 0;
+              if (data.section === 'body') {
+                const rowData = tableRows[data.row.index];
+                if (rowData) {
+                  rawVal = key === 'opening' ? rowData._openingRaw : rowData._closingRaw;
+                }
+              } else {
+                rawVal = key === 'opening' ? totalOpeningRaw : totalClosingRaw;
+              }
+
+              if (rawVal >= 0.5) {
+                const textStr = Array.isArray(data.cell.text) ? data.cell.text.join('') : String(data.cell.text || '');
+                const cellFontSize = data.cell.styles.fontSize || 8;
+                const cellFontStyle = data.cell.styles.fontStyle || 'normal';
+                const rightPad = (data.cell.styles.cellPadding && typeof data.cell.styles.cellPadding === 'object')
+                  ? (data.cell.styles.cellPadding.right ?? 2.5)
+                  : 2.5;
+                doc.setFont('Roboto', cellFontStyle);
+                doc.setFontSize(cellFontSize);
+                const textWidth = doc.getTextWidth(textStr);
+                const arrowHeight = Math.max(4.4, cellFontSize * 0.66);
+                const arrowX = Math.max(data.cell.x + 3.2, data.cell.x + data.cell.width - rightPad - textWidth - 4.0);
+                const arrowY = data.cell.y + data.cell.height / 2;
+                drawUpArrow(arrowX, arrowY, arrowHeight);
+              }
+            }
+          }
+
           if (data.section === 'body' && data.column.dataKey === 'partyName') {
             const rowData = tableRows[data.row.index];
             if (rowData && (rowData._city || (isExtraDetailed && rowData.isBadDebt))) {
@@ -648,14 +760,24 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData,
         didDrawPage: function (data) {
           // Footer: page number right, company stamp + last updated left
           const pageH = doc.internal.pageSize.getHeight();
+          doc.setFont("Roboto", "normal");
           doc.setFontSize(6.5);
           doc.setTextColor(140, 140, 140);
           const updatedStamp = lastUpdatedText ? ` • Updated: ${lastUpdatedText}` : '';
           doc.text(`Sri Brundabana Enterprises${updatedStamp}`, mL, pageH - 14);
-          const styleLabel = isExtraDetailed
-            ? ' • Extra Detailed (*Partial Pending)'
-            : (style === 'detailed' ? ' • Detailed' : '');
-          doc.text("Page " + doc.internal.getNumberOfPages() + styleLabel, pw - mR, pageH - 14, { align: "right" });
+          if (isDetailed) {
+            const prefix = `Page ${doc.internal.getNumberOfPages()} • Detailed (`;
+            const suffix = ' We Owe Party)';
+            const suffixW = doc.getTextWidth(suffix);
+            const arrowSlot = 4.6;
+            doc.text(suffix, pw - mR, pageH - 14, { align: "right" });
+            drawUpArrow(pw - mR - suffixW - arrowSlot / 2, pageH - 16.0, 4.0, [140, 140, 140]);
+            doc.setTextColor(140, 140, 140);
+            doc.text(prefix, pw - mR - suffixW - arrowSlot, pageH - 14, { align: "right" });
+          } else {
+            const styleLabel = isExtraDetailed ? ' • Extra Detailed (*Partial Pending)' : '';
+            doc.text("Page " + doc.internal.getNumberOfPages() + styleLabel, pw - mR, pageH - 14, { align: "right" });
+          }
         }
       });
 

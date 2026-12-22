@@ -161,7 +161,7 @@
                     </div>
                   </div>
                   <p class="text-[11px] leading-relaxed" :class="pdfStyle === 'detailed' ? 'text-violet-200' : 'text-slate-500'">
-                    Each bill & payment listed individually with date & amount, bold total underneath.
+                    Each bill & payment listed individually with date & amount, ↑ for we-owe balance & bottom grand total.
                   </p>
                   <div v-if="pdfStyle === 'detailed'" class="absolute top-3 right-3">
                     <i class="fa-solid fa-circle-check text-emerald-300"></i>
