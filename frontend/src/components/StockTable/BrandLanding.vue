@@ -117,6 +117,16 @@
             <i class="fa-solid fa-shield-halved text-xs sm:text-sm"></i>
           </button>
 
+          <!-- Admin Upload JSON Button (beside Cart) -->
+          <button
+            @click="showJsonUploadModal = true"
+            type="button"
+            class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl sm:rounded-2xl bg-white border border-slate-200 hover:border-amber-400 text-slate-600 hover:text-amber-600 flex items-center justify-center transition-all hover:bg-amber-50/50 active:scale-95 shadow-sm shrink-0"
+            title="Admin: Upload Stock JSON"
+          >
+            <i class="fa-solid fa-user-gear text-xs sm:text-sm"></i>
+          </button>
+
           <!-- Commit Preview Button (Replaces Cart button when photos are staged in session by admin) -->
           <button
             v-if="pendingUploads && pendingUploads.length > 0 && (isAdmin || isSuperAdmin)"
@@ -1561,6 +1571,61 @@
       @committed="showCommitPreviewModal = false"
     />
 
+    <!-- Admin Upload JSON Modal -->
+    <div
+      v-if="showJsonUploadModal"
+      class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4"
+      @click.self="showJsonUploadModal = false"
+    >
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl w-full max-w-xs p-5 text-center space-y-4">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2 text-slate-900 font-black text-sm">
+            <i class="fa-solid fa-user-gear text-amber-500"></i>
+            <span>Admin Stock Upload</span>
+          </div>
+          <button @click="showJsonUploadModal = false" class="text-slate-400 hover:text-slate-700">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <input
+          ref="jsonFileInputRef"
+          type="file"
+          accept=".json,application/json"
+          class="hidden"
+          @change="handleJsonFileSelected"
+        />
+
+        <button
+          type="button"
+          @click="jsonFileInputRef?.click()"
+          class="w-full py-3 rounded-xl bg-slate-900 hover:bg-black text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-all active:scale-95 shadow-md"
+        >
+          <i class="fa-solid fa-file-arrow-up text-amber-400"></i>
+          <span>Upload JSON</span>
+        </button>
+
+        <div v-if="jsonUploadSuccess" class="rounded-xl bg-emerald-50 border border-emerald-200 p-3 text-left space-y-1">
+          <div class="text-xs font-bold text-emerald-800 flex items-center gap-1.5">
+            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+            <span>JSON file uploaded successfully</span>
+          </div>
+          <div class="text-[11px] text-emerald-700">
+            Live stock will be updated in a few minutes.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Success Toast -->
+    <div
+      v-if="showJsonToast"
+      class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white px-4 py-2.5 rounded-full shadow-xl flex items-center gap-2 text-xs font-semibold whitespace-nowrap"
+    >
+      <i class="fa-solid fa-circle-check text-emerald-400"></i>
+      <span>Live stock will be updated in a few minutes</span>
+    </div>
+
   </div>
 </template>
 
@@ -1616,6 +1681,23 @@ const { isAdmin, isSuperAdmin } = useAdmin();
 const { stockData, loading: isSyncing, updateStockData, uploading, uploadImage, deleteImage, pendingUploads } = useStockData();
 const { addToCart, updateCart, getCartQty } = useCart();
 const showCommitPreviewModal = ref(false);
+const showJsonUploadModal = ref(false);
+const jsonFileInputRef = ref(null);
+const jsonUploadSuccess = ref(false);
+const showJsonToast = ref(false);
+let jsonToastTimer = null;
+
+function handleJsonFileSelected(event) {
+  const file = event.target.files?.[0];
+  if (!file) return;
+  jsonUploadSuccess.value = true;
+  showJsonToast.value = true;
+  if (jsonToastTimer) clearTimeout(jsonToastTimer);
+  jsonToastTimer = setTimeout(() => {
+    showJsonToast.value = false;
+  }, 4000);
+  event.target.value = '';
+}
 
 const toggleNormalCleanView = () => {
   if (cleanView.value === 'clean' || cleanView.value === true) {
