@@ -985,7 +985,7 @@
           @click="selectTab('ParagonDiscount')"
         >
           <!-- Logo Section -->
-          <div class="w-20 sm:w-28 h-full bg-white flex items-center justify-center rounded-r-2xl border-r-2 border-red-800 z-10 shadow-md px-2 shrink-0">
+          <div class="w-20 sm:w-28 h-full bg-black flex items-center justify-center rounded-r-2xl border-r-2 border-red-800 z-10 shadow-md px-2 shrink-0">
             <CachedImage
               :src="ParagonLogo"
               alt="Paragon"
