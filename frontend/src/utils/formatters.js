@@ -1,4 +1,5 @@
 import { extractColor } from './colors.js';
+import { getCubixAutoImage } from './cubixAutoLink.js';
 
 /**
  * Format product name to title case
@@ -93,7 +94,7 @@ export { getPreferredImageUrl };
  */
 export function getProductImage(product) {
     if (!product) return null;
-    return getPreferredImageUrl(product);
+    return getPreferredImageUrl(product) || getCubixAutoImage(product.productName);
 }
 
 /**
