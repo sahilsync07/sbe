@@ -2,14 +2,14 @@ import cubixPhotoIndex from '../../public/assets/cubix-photo-index.json';
 
 const COLOR_ALIASES = [
   [/\b(BLACK|BLK|BLCK|BK)\b/, 'BLK'],
-  [/\b(BROWN|BRN|BRWN|CHOCOLATE|CHOC)\b/, 'BRN'],
+  [/\b(BROWN|BRN|BRWN|CHOCOLATE|CHOC|CHO)\b/, 'BRN'],
   [/\b(MAROON|MEROON|MRN)\b/, 'MRN'],
   [/\b(GREY|GRAY|GRY)\b/, 'GRY'],
   [/\b(NAVY|NVY)\b/, 'NVY'],
   [/\b(BLUE|BLU)\b/, 'BLU'],
   [/\b(PEACH|PCH)\b/, 'PCH'],
   [/\b(PINK|PNK)\b/, 'PNK'],
-  [/\b(LAVENDER|LAVANDER|LVNDR)\b/, 'LVNDR'],
+  [/\b(LAVENDER|LAVANDER|LVNDR|LVDR|LAV)\b/, 'LVNDR'],
   [/\b(GRAPE|GRP)\b/, 'GRP'],
   [/\b(PURPLE|PPL)\b/, 'PPL'],
   [/\b(SILVER|SLV)\b/, 'SLV'],
@@ -41,7 +41,7 @@ export function getCubixAutoImage(productName) {
   const upper = String(productName).toUpperCase();
   if (!/(CBX|CUBIX|CB\s)/.test(upper)) return null;
 
-  const codeMatch = upper.match(/\b(\d{4,5})\b/);
+  const codeMatch = upper.match(/(?:^|[^A-Z0-9])[A-Z]?(\d{4,5})(?!\d)/);
   if (!codeMatch) return null;
   const code = codeMatch[1];
 
@@ -49,7 +49,7 @@ export function getCubixAutoImage(productName) {
   if (!variants) return null;
 
   // Strip size/MRP suffix before detecting color
-  const beforeMeta = upper.slice(codeMatch.index + code.length).split(/[\(\[]|MRP|RS/)[0];
+  const beforeMeta = upper.slice(codeMatch.index + codeMatch[0].length).split(/[\(\[]|MRP|RS/)[0];
   for (const [regex, normColor] of COLOR_ALIASES) {
     if (regex.test(beforeMeta) && variants[normColor]) {
       return variants[normColor];

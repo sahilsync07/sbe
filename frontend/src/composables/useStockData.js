@@ -5,6 +5,7 @@ import { Capacitor } from '@capacitor/core';
 import { useAppStore } from '../stores/appStore';
 import { storeToRefs } from 'pinia';
 import { extractColor } from '../utils/colors.js';
+import { getCubixAutoImage } from '../utils/cubixAutoLink.js';
 import { useGitHubTokenModal, DEFAULT_GITHUB_TOKEN } from './useGitHubTokenModal';
 import { markCloudFailed } from '../utils/cloudStatus.js';
 import {
@@ -476,6 +477,20 @@ export function useStockData(isLocal) {
                         brands: ajantaBrands,
                         products: ajantaBrands.flatMap(b => b.products || [])
                     });
+                }
+            }
+        }
+
+        // Auto-link verified sbe-photos URLs for imageless Cubix articles
+        for (const group of data) {
+            if (!group.products || group.groupName === '_META_DATA_') continue;
+            for (const p of group.products) {
+                if (!p.imageUrl && p.productName) {
+                    const autoUrl = getCubixAutoImage(p.productName);
+                    if (autoUrl) {
+                        p.imageUrl = autoUrl;
+                        if (!p.secondaryImageUrl) p.secondaryImageUrl = autoUrl;
+                    }
                 }
             }
         }
