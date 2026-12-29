@@ -12,11 +12,10 @@ const ask = (q) => new Promise((resolve) => rl.question(q, resolve));
 
 async function isBackendUp() {
   try {
-    await axios.get(`${BASE_URL}/api/tally-health`, { timeout: 1500 });
+    await axios.get(`${BASE_URL}/api/health`, { timeout: 1500 });
     return true;
-  } catch (err) {
-    // 500 means backend IS up (Tally just isn't reachable)
-    return Boolean(err.response);
+  } catch {
+    return false;
   }
 }
 

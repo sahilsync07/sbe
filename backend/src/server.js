@@ -927,7 +927,8 @@ app.post("/api/updateStockData", async (req, res) => {
       throw new Error(`Cannot write to stock-data.json: ${err.message}`);
     }
 
-    // ---- 9. Also sync ledger data ------------------------------------------------
+    // ---- 9. Also sync ledger data (brief pause so Tally HTTP server resets cleanly) ----
+    await new Promise((r) => setTimeout(r, 800));
     let ledgerResult = { success: false, error: "Not attempted" };
     try {
       ledgerResult = await syncLedgerToFile();
@@ -1199,10 +1200,16 @@ app.post("/api/pushSync", async (req, res) => {
   }
 });
 
+app.get("/api/health", (req, res) => {
+  res.json({ ok: true });
+});
+
 app.get("/api/tally-health", async (req, res) => {
   try {
-    const response = await axios.post(tallyUrl, tallyRequestXML, {
-      timeout: tallyTimeout,
+    // Lightweight ping (just checks if Tally port 9000 XML server is listening without heavy export)
+    const pingXML = `<ENVELOPE><HEADER><VERSION>1</VERSION><TALLYREQUEST>Export</TALLYREQUEST><TYPE>Data</TYPE><ID>List of Companies</ID></HEADER><BODY><DESC><STATICVARIABLES><SVEXPORTFORMAT>$$SysName:XML</SVEXPORTFORMAT></STATICVARIABLES></DESC></BODY></ENVELOPE>`;
+    const response = await axios.post(tallyUrl, pingXML, {
+      timeout: 5000,
       headers: { "Content-Type": "text/xml" },
     });
     console.log("Tally health check success:", response.status);
@@ -1212,7 +1219,7 @@ app.get("/api/tally-health", async (req, res) => {
       code: response.status,
     });
   } catch (error) {
-    console.error("Tally health check failed:", error.message, error.stack);
+    console.error("Tally health check failed:", error.message);
     res.status(500).json({ error: `Tally unreachable: ${error.message}` });
   }
 });
