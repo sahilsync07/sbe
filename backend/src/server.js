@@ -786,12 +786,24 @@ app.post("/api/updateStockData", async (req, res) => {
     console.log("Preserved products with images:", Object.values(imageProducts).reduce((sum, g) => sum + Object.keys(g).length, 0));
 
     // ---- 4. Fetch fresh data from Tally --------------------------------------
+    const skipPush = req.query.skipPush === "1" || req.body?.skipPush === true;
+    const syncedBy = String(req.body?.syncedBy || "").replace(/["\r\n]/g, "").trim();
+
     let stockData;
     try {
       stockData = await fetchTallyData();
       console.log("✅ Successfully fetched fresh data from Tally");
     } catch (tallyError) {
       console.error("⚠️  Tally fetch failed:", tallyError.message);
+
+      if (skipPush) {
+        return res.status(503).json({
+          error: "Tally unavailable",
+          message: tallyError.message,
+          suggestion: "Ensure Tally is open with web server enabled on port 9000"
+        });
+      }
+
       console.log("📋 Using existing stock data as fallback");
 
       // Return existing data without modification if Tally is unavailable
@@ -925,15 +937,20 @@ app.post("/api/updateStockData", async (req, res) => {
       ledgerResult = { success: false, error: ledgerErr.message };
     }
 
-    // ---- 10. Git commit & push (fire-and-forget) ----------------------------
+    // ---- 10. Git commit & push (unless CLI defers push for name prompt) -------
     const timestamp = getCommitTimestamp();
-    const commitMsg = `Stock Data Update ${timestamp}`;
-    // Don't await — let git run in the background so the response is instant
-    gitCommitAndPush(commitMsg).then((gitResult) => {
-      if (!gitResult.success) {
-        console.warn(`⚠️ Git push failed (non-fatal): ${gitResult.message}`);
-      }
-    });
+    const commitMsg = syncedBy
+      ? `Stock Data Update ${timestamp} - synced by ${syncedBy}`
+      : `Stock Data Update ${timestamp}`;
+
+    if (!skipPush) {
+      // Don't await — let git run in the background so the response is instant
+      gitCommitAndPush(commitMsg).then((gitResult) => {
+        if (!gitResult.success) {
+          console.warn(`⚠️ Git push failed (non-fatal): ${gitResult.message}`);
+        }
+      });
+    }
 
     res.json({
       message: "Stock data updated successfully from Tally",
@@ -1162,6 +1179,23 @@ app.post("/api/updateNotifications", async (req, res) => {
   } catch (error) {
     console.error("Error in updateNotifications:", error.message);
     res.status(500).json({ error: error.message });
+  }
+});
+
+app.post("/api/pushSync", async (req, res) => {
+  try {
+    const syncedBy = String(req.body?.syncedBy || "").replace(/["\r\n]/g, "").trim();
+    const timestamp = getCommitTimestamp();
+    const commitMsg = syncedBy
+      ? `Stock Data Update ${timestamp} - synced by ${syncedBy}`
+      : `Stock Data Update ${timestamp}`;
+    const gitResult = await gitCommitAndPush(commitMsg);
+    if (!gitResult.success) {
+      return res.status(500).json({ success: false, error: gitResult.message, commitMsg });
+    }
+    res.json({ success: true, commitMsg, message: gitResult.message });
+  } catch (error) {
+    res.status(500).json({ success: false, error: error.message });
   }
 });
 

@@ -1,23 +1,22 @@
 @echo off
 setlocal
 
-REM Get the script directory
 set "SCRIPT_DIR=%~dp0"
 cd /d "%SCRIPT_DIR%"
 
 echo ===================================================
-echo      Starting Tally Stock App (SBE)
+echo      SBE 1-Click Tally Sync ^& Push
 echo ===================================================
 
 echo.
-echo [1/3] Checking for updates...
-call git pull
+echo [1/3] Pulling latest updates...
+call git pull --rebase origin main
 if %ERRORLEVEL% NEQ 0 (
-    echo Warning: Git pull failed or not a git repository. Continuing...
+    echo Warning: Git pull had an issue. Continuing...
 )
 
 echo.
-echo [2/3] Checking Backend...
+echo [2/3] Checking Backend dependencies...
 if not exist "backend\node_modules" (
     echo Installing backend dependencies...
     cd backend
@@ -25,25 +24,10 @@ if not exist "backend\node_modules" (
     cd ..
 )
 
-echo Starting Backend Server...
-start "SBE Backend (Port 3000)" cmd /k "cd /d "%SCRIPT_DIR%backend" && npm start"
-
 echo.
-echo [3/3] Checking Frontend...
-if not exist "frontend\node_modules" (
-    echo Installing frontend dependencies...
-    cd frontend
-    call npm install
-    cd ..
-)
-
-echo Starting Frontend Dev Server...
-start "SBE Frontend" cmd /k "cd /d "%SCRIPT_DIR%frontend" && npm run dev"
+echo [3/3] Running Tally Sync...
+node backend\sync-now.js
 
 echo.
 echo ===================================================
-echo      App started!
-echo      Backend: http://localhost:3000
-echo      Frontend: Check the Vite terminal
-echo ===================================================
-echo.
+pause
