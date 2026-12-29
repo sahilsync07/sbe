@@ -1,7 +1,7 @@
 [
   {
     "groupName": "_META_DATA_",
-    "lastSync": "2026-12-27T08:59:42.012Z",
+    "lastSync": "2026-12-29T05:26:18.069Z",
     "ledgers": []
   },
   {
@@ -10,7 +10,7 @@
       {
         "ledgerName": "Profit & Loss A/c",
         "openingBalance": 11242739.04,
-        "closingBalance": 9545217.68,
+        "closingBalance": 9575269.92,
         "entries": [],
         "partyType": "wholesaler",
         "creditStatus": "normal",
@@ -2667,7 +2667,7 @@
       {
         "ledgerName": "SHREE F/W, SKLM",
         "openingBalance": 232630,
-        "closingBalance": -3300828,
+        "closingBalance": -3380748,
         "entries": [
           {
             "date": "29-Apr-26",
@@ -3129,6 +3129,13 @@
             "voucherNo": "1807/26-27",
             "type": "Tax Invoice",
             "amount": 468679,
+            "drCr": "Dr"
+          },
+          {
+            "date": "27-Dec-26",
+            "voucherNo": "1841/26-27",
+            "type": "Tax Invoice",
+            "amount": 79920,
             "drCr": "Dr"
           }
         ],
@@ -36736,7 +36743,7 @@
       {
         "ledgerName": "CGST@",
         "openingBalance": 2467361.1,
-        "closingBalance": 2909770.76,
+        "closingBalance": 2911127.14,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -48619,7 +48626,7 @@
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 584,
+            "voucherNo": 585,
             "type": "Purchase",
             "amount": 1459.51,
             "drCr": "Dr"
@@ -48633,7 +48640,7 @@
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 585,
+            "voucherNo": 586,
             "type": "Purchase",
             "amount": 15584.11,
             "drCr": "Dr"
@@ -48668,14 +48675,14 @@
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 586,
+            "voucherNo": 587,
             "type": "Purchase",
             "amount": 918.75,
             "drCr": "Dr"
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 587,
+            "voucherNo": 588,
             "type": "Purchase",
             "amount": 6403.92,
             "drCr": "Dr"
@@ -49060,7 +49067,7 @@
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 589,
+            "voucherNo": 593,
             "type": "Purchase",
             "amount": 11159.01,
             "drCr": "Dr"
@@ -49113,6 +49120,20 @@
             "type": "Tax Invoice",
             "amount": 74.79,
             "drCr": "Cr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 599,
+            "type": "Purchase",
+            "amount": 7767.02,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 600,
+            "type": "Purchase",
+            "amount": 1389.34,
+            "drCr": "Dr"
           },
           {
             "date": "25-Dec-26",
@@ -49221,13 +49242,6 @@
           },
           {
             "date": "26-Dec-26",
-            "voucherNo": 598,
-            "type": "Purchase",
-            "amount": 7767.02,
-            "drCr": "Dr"
-          },
-          {
-            "date": "26-Dec-26",
             "voucherNo": "1831/26-27",
             "type": "Tax Invoice",
             "amount": 563.21,
@@ -49295,6 +49309,48 @@
             "type": "Tax Invoice",
             "amount": 1009.72,
             "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1842/26-27",
+            "type": "Tax Invoice",
+            "amount": 570.95,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1843/26-27",
+            "type": "Tax Invoice",
+            "amount": 468.5,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1844/26-27",
+            "type": "Tax Invoice",
+            "amount": 4.78,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1845/26-27",
+            "type": "Tax Invoice",
+            "amount": 748.68,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1846/26-27",
+            "type": "Tax Invoice",
+            "amount": 972.08,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 95,
+            "type": "Credit Note",
+            "amount": 19.27,
+            "drCr": "Dr"
           }
         ],
         "partyType": "wholesaler",
@@ -49317,7 +49373,7 @@
       {
         "ledgerName": "IGST",
         "openingBalance": -2922967.52,
-        "closingBalance": -3630710.7,
+        "closingBalance": -3643616.13,
         "entries": [
           {
             "date": "2-Apr-26",
@@ -53366,6 +53422,13 @@
             "drCr": "Dr"
           },
           {
+            "date": "12-Dec-26",
+            "voucherNo": 578,
+            "type": "Purchase",
+            "amount": 3805.71,
+            "drCr": "Dr"
+          },
+          {
             "date": "13-Dec-26",
             "voucherNo": "1697/26-27",
             "type": "Tax Invoice",
@@ -53388,14 +53451,14 @@
           },
           {
             "date": "15-Dec-26",
-            "voucherNo": 578,
+            "voucherNo": 579,
             "type": "Purchase",
             "amount": 6777.14,
             "drCr": "Dr"
           },
           {
             "date": "15-Dec-26",
-            "voucherNo": 579,
+            "voucherNo": 580,
             "type": "Purchase",
             "amount": 22752.86,
             "drCr": "Dr"
@@ -53409,28 +53472,28 @@
           },
           {
             "date": "16-Dec-26",
-            "voucherNo": 580,
+            "voucherNo": 581,
             "type": "Purchase",
             "amount": 7791.15,
             "drCr": "Dr"
           },
           {
             "date": "17-Dec-26",
-            "voucherNo": 581,
+            "voucherNo": 582,
             "type": "Purchase",
             "amount": 891.77,
             "drCr": "Dr"
           },
           {
             "date": "17-Dec-26",
-            "voucherNo": 582,
+            "voucherNo": 583,
             "type": "Purchase",
             "amount": 284.82,
             "drCr": "Dr"
           },
           {
             "date": "17-Dec-26",
-            "voucherNo": 583,
+            "voucherNo": 584,
             "type": "Purchase",
             "amount": 854.64,
             "drCr": "Dr"
@@ -53506,6 +53569,27 @@
             "drCr": "Cr"
           },
           {
+            "date": "22-Dec-26",
+            "voucherNo": 589,
+            "type": "Purchase",
+            "amount": 3828.85,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Dec-26",
+            "voucherNo": 590,
+            "type": "Purchase",
+            "amount": 2637.57,
+            "drCr": "Dr"
+          },
+          {
+            "date": "22-Dec-26",
+            "voucherNo": 591,
+            "type": "Purchase",
+            "amount": 415.67,
+            "drCr": "Dr"
+          },
+          {
             "date": "24-Dec-26",
             "voucherNo": "1805/26-27",
             "type": "Tax Invoice",
@@ -53514,7 +53598,7 @@
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 588,
+            "voucherNo": 592,
             "type": "Purchase",
             "amount": 13955.44,
             "drCr": "Dr"
@@ -53528,35 +53612,35 @@
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 590,
+            "voucherNo": 594,
             "type": "Purchase",
             "amount": 1741.48,
             "drCr": "Dr"
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 591,
+            "voucherNo": 595,
             "type": "Purchase",
             "amount": 1444.58,
             "drCr": "Dr"
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 592,
+            "voucherNo": 596,
             "type": "Purchase",
             "amount": 319.2,
             "drCr": "Dr"
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 593,
+            "voucherNo": 597,
             "type": "Purchase",
             "amount": 6304.9,
             "drCr": "Dr"
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 594,
+            "voucherNo": 598,
             "type": "Purchase",
             "amount": 2205.7,
             "drCr": "Dr"
@@ -53577,7 +53661,7 @@
           },
           {
             "date": "26-Dec-26",
-            "voucherNo": 595,
+            "voucherNo": 601,
             "type": "Purchase",
             "amount": 1378,
             "drCr": "Dr"
@@ -53591,16 +53675,23 @@
           },
           {
             "date": "26-Dec-26",
-            "voucherNo": 596,
+            "voucherNo": 602,
             "type": "Purchase",
             "amount": 15299.83,
             "drCr": "Dr"
           },
           {
-            "date": "26-Dec-26",
-            "voucherNo": 597,
+            "date": "27-Dec-26",
+            "voucherNo": "1841/26-27",
+            "type": "Tax Invoice",
+            "amount": 3805.71,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 603,
             "type": "Purchase",
-            "amount": 3828.85,
+            "amount": 9852.19,
             "drCr": "Dr"
           }
         ],
@@ -53624,7 +53715,7 @@
       {
         "ledgerName": "SGST @",
         "openingBalance": 2468362.35,
-        "closingBalance": 2910772.01,
+        "closingBalance": 2912128.39,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -65507,7 +65598,7 @@
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 584,
+            "voucherNo": 585,
             "type": "Purchase",
             "amount": 1459.51,
             "drCr": "Dr"
@@ -65521,7 +65612,7 @@
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 585,
+            "voucherNo": 586,
             "type": "Purchase",
             "amount": 15584.11,
             "drCr": "Dr"
@@ -65556,14 +65647,14 @@
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 586,
+            "voucherNo": 587,
             "type": "Purchase",
             "amount": 918.75,
             "drCr": "Dr"
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 587,
+            "voucherNo": 588,
             "type": "Purchase",
             "amount": 6403.92,
             "drCr": "Dr"
@@ -65948,7 +66039,7 @@
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 589,
+            "voucherNo": 593,
             "type": "Purchase",
             "amount": 11159.01,
             "drCr": "Dr"
@@ -66001,6 +66092,20 @@
             "type": "Tax Invoice",
             "amount": 74.79,
             "drCr": "Cr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 599,
+            "type": "Purchase",
+            "amount": 7767.02,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 600,
+            "type": "Purchase",
+            "amount": 1389.34,
+            "drCr": "Dr"
           },
           {
             "date": "25-Dec-26",
@@ -66109,13 +66214,6 @@
           },
           {
             "date": "26-Dec-26",
-            "voucherNo": 598,
-            "type": "Purchase",
-            "amount": 7767.02,
-            "drCr": "Dr"
-          },
-          {
-            "date": "26-Dec-26",
             "voucherNo": "1831/26-27",
             "type": "Tax Invoice",
             "amount": 563.21,
@@ -66183,6 +66281,48 @@
             "type": "Tax Invoice",
             "amount": 1009.72,
             "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1842/26-27",
+            "type": "Tax Invoice",
+            "amount": 570.95,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1843/26-27",
+            "type": "Tax Invoice",
+            "amount": 468.5,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1844/26-27",
+            "type": "Tax Invoice",
+            "amount": 4.78,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1845/26-27",
+            "type": "Tax Invoice",
+            "amount": 748.68,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1846/26-27",
+            "type": "Tax Invoice",
+            "amount": 972.08,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 95,
+            "type": "Credit Note",
+            "amount": 19.27,
+            "drCr": "Dr"
           }
         ],
         "partyType": "wholesaler",
@@ -68255,7 +68395,7 @@
       {
         "ledgerName": "PURNA CHANDRA DAMADAR, DAMBUSARA",
         "openingBalance": -31345,
-        "closingBalance": -11488,
+        "closingBalance": -31364,
         "entries": [
           {
             "date": "4-Apr-26",
@@ -68445,6 +68585,13 @@
             "type": "Receipt",
             "amount": 15000,
             "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1843/26-27",
+            "type": "Tax Invoice",
+            "amount": 19876,
+            "drCr": "Dr"
           }
         ]
       },
@@ -70697,7 +70844,7 @@
       {
         "ledgerName": "Discount Allowed",
         "openingBalance": 0,
-        "closingBalance": -44137,
+        "closingBalance": -46397,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -71194,6 +71341,20 @@
             "voucherNo": 418,
             "type": "Journal",
             "amount": 394,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 443,
+            "type": "Journal",
+            "amount": 1007,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 444,
+            "type": "Journal",
+            "amount": 1253,
             "drCr": "Dr"
           }
         ]
@@ -73813,7 +73974,7 @@
       {
         "ledgerName": "PACKING & TRANSPORTATING EXPENSES",
         "openingBalance": 0,
-        "closingBalance": 167350,
+        "closingBalance": 168250,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -77146,6 +77307,27 @@
             "type": "Tax Invoice",
             "amount": 600,
             "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1843/26-27",
+            "type": "Tax Invoice",
+            "amount": 200,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1845/26-27",
+            "type": "Tax Invoice",
+            "amount": 300,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1846/26-27",
+            "type": "Tax Invoice",
+            "amount": 400,
+            "drCr": "Cr"
           }
         ]
       },
@@ -77386,7 +77568,7 @@
       {
         "ledgerName": "ROUND OFF-SALE",
         "openingBalance": 0,
-        "closingBalance": -0.44,
+        "closingBalance": -0.65,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -90862,6 +91044,55 @@
             "type": "Tax Invoice",
             "amount": 0.33,
             "drCr": "Dr"
+          },
+          {
+            "date": "27-Dec-26",
+            "voucherNo": "1841/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.08,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1842/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.42,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1843/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.38,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1844/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.15,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1845/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.46,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1846/26-27",
+            "type": "Tax Invoice",
+            "amount": 0.23,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 95,
+            "type": "Credit Note",
+            "amount": 0.21,
+            "drCr": "Cr"
           }
         ]
       },
@@ -94773,7 +95004,7 @@
       {
         "ledgerName": "Discount Received",
         "openingBalance": 0,
-        "closingBalance": 179696,
+        "closingBalance": 195473,
         "entries": [
           {
             "date": "2-Jun-26",
@@ -94843,6 +95074,13 @@
             "voucherNo": 441,
             "type": "Journal",
             "amount": 12697,
+            "drCr": "Cr"
+          },
+          {
+            "date": "16-Dec-26",
+            "voucherNo": 445,
+            "type": "Journal",
+            "amount": 15777,
             "drCr": "Cr"
           }
         ]
@@ -101795,7 +102033,7 @@
       {
         "ledgerName": "DILIP SAHU, NARAYANPATNA",
         "openingBalance": -59620,
-        "closingBalance": -50439,
+        "closingBalance": -91667,
         "entries": [
           {
             "date": "15-Apr-26",
@@ -101964,6 +102202,13 @@
             "type": "Receipt",
             "amount": 40000,
             "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1846/26-27",
+            "type": "Tax Invoice",
+            "amount": 41228,
+            "drCr": "Dr"
           }
         ]
       },
@@ -103230,7 +103475,7 @@
       {
         "ledgerName": "PRAKASH MOHAPATRA, POTANGI",
         "openingBalance": 0,
-        "closingBalance": -105939,
+        "closingBalance": -137683,
         "entries": [
           {
             "date": "31-Aug-26",
@@ -103412,6 +103657,13 @@
             "voucherNo": "1798/26-27",
             "type": "Tax Invoice",
             "amount": 8756,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1845/26-27",
+            "type": "Tax Invoice",
+            "amount": 31744,
             "drCr": "Dr"
           }
         ]
@@ -104221,7 +104473,7 @@
       {
         "ledgerName": "TANU FOOTWEAR, KUMBHARIPUT",
         "openingBalance": 0,
-        "closingBalance": -34781,
+        "closingBalance": -33972,
         "entries": [
           {
             "date": "9-Aug-26",
@@ -104341,6 +104593,13 @@
             "type": "Tax Invoice",
             "amount": 24660,
             "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 95,
+            "type": "Credit Note",
+            "amount": 809,
+            "drCr": "Cr"
           }
         ]
       },
@@ -106118,7 +106377,7 @@
       {
         "ledgerName": "Paragon Polymer Products Pvt Ltd.",
         "openingBalance": 438230.06,
-        "closingBalance": 1541937.35,
+        "closingBalance": 1600289.35,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -107011,14 +107270,14 @@
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 584,
+            "voucherNo": 585,
             "type": "Purchase",
             "amount": 61300,
             "drCr": "Cr"
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 585,
+            "voucherNo": 586,
             "type": "Purchase",
             "amount": 654530,
             "drCr": "Cr"
@@ -107032,14 +107291,14 @@
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 586,
+            "voucherNo": 587,
             "type": "Purchase",
             "amount": 38587,
             "drCr": "Cr"
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 587,
+            "voucherNo": 588,
             "type": "Purchase",
             "amount": 268964,
             "drCr": "Cr"
@@ -107053,16 +107312,23 @@
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 589,
+            "voucherNo": 593,
             "type": "Purchase",
             "amount": 468679,
             "drCr": "Cr"
           },
           {
-            "date": "26-Dec-26",
-            "voucherNo": 598,
+            "date": "24-Dec-26",
+            "voucherNo": 599,
             "type": "Purchase",
             "amount": 326215,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 600,
+            "type": "Purchase",
+            "amount": 58352,
             "drCr": "Cr"
           }
         ]
@@ -107647,17 +107913,17 @@
             "drCr": "Cr"
           },
           {
-            "date": "24-Dec-26",
-            "voucherNo": 590,
+            "date": "22-Dec-26",
+            "voucherNo": 589,
             "type": "Purchase",
-            "amount": 36571,
+            "amount": 80406,
             "drCr": "Cr"
           },
           {
-            "date": "26-Dec-26",
-            "voucherNo": 597,
+            "date": "24-Dec-26",
+            "voucherNo": 594,
             "type": "Purchase",
-            "amount": 80406,
+            "amount": 36571,
             "drCr": "Cr"
           }
         ]
@@ -107665,7 +107931,7 @@
       {
         "ledgerName": "PARAGON POLYMER PRODUCTS PVT LTD(HARYANA)",
         "openingBalance": 144207,
-        "closingBalance": 364234,
+        "closingBalance": 428352,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -107805,6 +108071,20 @@
             "voucherNo": 567,
             "type": "Purchase",
             "amount": 40366,
+            "drCr": "Cr"
+          },
+          {
+            "date": "22-Dec-26",
+            "voucherNo": 590,
+            "type": "Purchase",
+            "amount": 55389,
+            "drCr": "Cr"
+          },
+          {
+            "date": "22-Dec-26",
+            "voucherNo": 591,
+            "type": "Purchase",
+            "amount": 8729,
             "drCr": "Cr"
           }
         ]
@@ -108208,7 +108488,7 @@
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 591,
+            "voucherNo": 595,
             "type": "Purchase",
             "amount": 30336,
             "drCr": "Cr"
@@ -118060,13 +118340,13 @@
       {
         "ledgerName": "PURCHASE@GST",
         "openingBalance": 0,
-        "closingBalance": -45032417.71,
+        "closingBalance": -45422213.98,
         "entries": []
       },
       {
         "ledgerName": "ROUND OFF",
         "openingBalance": 0,
-        "closingBalance": 0.68,
+        "closingBalance": 0.77,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -121268,10 +121548,10 @@
             "drCr": "Dr"
           },
           {
-            "date": "15-Dec-26",
+            "date": "12-Dec-26",
             "voucherNo": 578,
             "type": "Purchase",
-            "amount": 0.14,
+            "amount": 0.08,
             "drCr": "Dr"
           },
           {
@@ -121279,49 +121559,49 @@
             "voucherNo": 579,
             "type": "Purchase",
             "amount": 0.14,
+            "drCr": "Dr"
+          },
+          {
+            "date": "15-Dec-26",
+            "voucherNo": 580,
+            "type": "Purchase",
+            "amount": 0.14,
             "drCr": "Cr"
           },
           {
             "date": "16-Dec-26",
-            "voucherNo": 580,
+            "voucherNo": 581,
             "type": "Purchase",
             "amount": 0.48,
             "drCr": "Dr"
           },
           {
             "date": "17-Dec-26",
-            "voucherNo": 581,
+            "voucherNo": 582,
             "type": "Purchase",
             "amount": 0.14,
             "drCr": "Cr"
           },
           {
             "date": "17-Dec-26",
-            "voucherNo": 582,
+            "voucherNo": 583,
             "type": "Purchase",
             "amount": 0.26,
             "drCr": "Cr"
           },
           {
             "date": "17-Dec-26",
-            "voucherNo": 583,
+            "voucherNo": 584,
             "type": "Purchase",
             "amount": 0.42,
             "drCr": "Dr"
           },
           {
             "date": "19-Dec-26",
-            "voucherNo": 584,
+            "voucherNo": 585,
             "type": "Purchase",
             "amount": 0.16,
             "drCr": "Dr"
-          },
-          {
-            "date": "19-Dec-26",
-            "voucherNo": 585,
-            "type": "Purchase",
-            "amount": 0,
-            "drCr": "Cr"
           },
           {
             "date": "19-Dec-26",
@@ -121334,85 +121614,120 @@
             "date": "19-Dec-26",
             "voucherNo": 587,
             "type": "Purchase",
+            "amount": 0,
+            "drCr": "Cr"
+          },
+          {
+            "date": "19-Dec-26",
+            "voucherNo": 588,
+            "type": "Purchase",
             "amount": 0.01,
             "drCr": "Dr"
           },
           {
-            "date": "24-Dec-26",
-            "voucherNo": 588,
-            "type": "Purchase",
-            "amount": 0.08,
-            "drCr": "Dr"
-          },
-          {
-            "date": "24-Dec-26",
+            "date": "22-Dec-26",
             "voucherNo": 589,
-            "type": "Purchase",
-            "amount": 0.02,
-            "drCr": "Dr"
-          },
-          {
-            "date": "24-Dec-26",
-            "voucherNo": 590,
             "type": "Purchase",
             "amount": 0.02,
             "drCr": "Cr"
           },
           {
-            "date": "24-Dec-26",
+            "date": "22-Dec-26",
+            "voucherNo": 590,
+            "type": "Purchase",
+            "amount": 0.05,
+            "drCr": "Cr"
+          },
+          {
+            "date": "22-Dec-26",
             "voucherNo": 591,
             "type": "Purchase",
-            "amount": 0.02,
+            "amount": 0.15,
             "drCr": "Cr"
           },
           {
             "date": "24-Dec-26",
             "voucherNo": 592,
             "type": "Purchase",
-            "amount": 0.2,
-            "drCr": "Cr"
+            "amount": 0.08,
+            "drCr": "Dr"
           },
           {
             "date": "24-Dec-26",
             "voucherNo": 593,
             "type": "Purchase",
-            "amount": 0.1,
+            "amount": 0.02,
             "drCr": "Dr"
           },
           {
             "date": "24-Dec-26",
             "voucherNo": 594,
             "type": "Purchase",
+            "amount": 0.02,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 595,
+            "type": "Purchase",
+            "amount": 0.02,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 596,
+            "type": "Purchase",
+            "amount": 0.2,
+            "drCr": "Cr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 597,
+            "type": "Purchase",
+            "amount": 0.1,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 598,
+            "type": "Purchase",
             "amount": 0.3,
             "drCr": "Dr"
           },
           {
+            "date": "24-Dec-26",
+            "voucherNo": 599,
+            "type": "Purchase",
+            "amount": 0.08,
+            "drCr": "Dr"
+          },
+          {
+            "date": "24-Dec-26",
+            "voucherNo": 600,
+            "type": "Purchase",
+            "amount": 0.02,
+            "drCr": "Dr"
+          },
+          {
             "date": "26-Dec-26",
-            "voucherNo": 595,
+            "voucherNo": 601,
             "type": "Purchase",
             "amount": 0.11,
             "drCr": "Dr"
           },
           {
             "date": "26-Dec-26",
-            "voucherNo": 596,
+            "voucherNo": 602,
             "type": "Purchase",
             "amount": 0.01,
             "drCr": "Dr"
           },
           {
-            "date": "26-Dec-26",
-            "voucherNo": 597,
+            "date": "28-Dec-26",
+            "voucherNo": 603,
             "type": "Purchase",
-            "amount": 0.02,
+            "amount": 0.03,
             "drCr": "Cr"
-          },
-          {
-            "date": "26-Dec-26",
-            "voucherNo": 598,
-            "type": "Purchase",
-            "amount": 0.04,
-            "drCr": "Dr"
           }
         ]
       }
@@ -127539,7 +127854,7 @@
       {
         "ledgerName": "Fashion F/w, TCR, Rayagada",
         "openingBalance": -9581,
-        "closingBalance": 12557,
+        "closingBalance": -11423,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -127806,6 +128121,13 @@
             "type": "Receipt",
             "amount": 30000,
             "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1842/26-27",
+            "type": "Tax Invoice",
+            "amount": 23980,
+            "drCr": "Dr"
           }
         ]
       },
@@ -137171,7 +137493,7 @@
       {
         "ledgerName": "SALE@GST",
         "openingBalance": 0,
-        "closingBalance": 48839484.29,
+        "closingBalance": 49025427.35,
         "entries": []
       },
       {
@@ -137557,7 +137879,7 @@
       {
         "ledgerName": "Aparna Mallik,Staff Rgda",
         "openingBalance": -18778,
-        "closingBalance": -29500,
+        "closingBalance": -29701,
         "entries": [
           {
             "date": "1-Apr-26",
@@ -137809,6 +138131,13 @@
             "voucherNo": 1188,
             "type": "Payment",
             "amount": 10000,
+            "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": "1844/26-27",
+            "type": "Tax Invoice",
+            "amount": 201,
             "drCr": "Dr"
           }
         ]
@@ -142285,7 +142614,7 @@
       {
         "ledgerName": "CUBIX FOOTWEAR",
         "openingBalance": 1738269,
-        "closingBalance": 3526091.79,
+        "closingBalance": 3732987.79,
         "entries": [
           {
             "date": "6-Apr-26",
@@ -142618,14 +142947,14 @@
           },
           {
             "date": "15-Dec-26",
-            "voucherNo": 579,
+            "voucherNo": 580,
             "type": "Purchase",
             "amount": 477810,
             "drCr": "Cr"
           },
           {
             "date": "16-Dec-26",
-            "voucherNo": 580,
+            "voucherNo": 581,
             "type": "Purchase",
             "amount": 163614.79,
             "drCr": "Cr"
@@ -142639,37 +142968,44 @@
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 588,
+            "voucherNo": 592,
             "type": "Purchase",
             "amount": 293064,
             "drCr": "Cr"
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 592,
+            "voucherNo": 596,
             "type": "Purchase",
             "amount": 6703,
             "drCr": "Cr"
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 593,
+            "voucherNo": 597,
             "type": "Purchase",
             "amount": 132403,
             "drCr": "Cr"
           },
           {
             "date": "24-Dec-26",
-            "voucherNo": 594,
+            "voucherNo": 598,
             "type": "Purchase",
             "amount": 46320,
             "drCr": "Cr"
           },
           {
             "date": "26-Dec-26",
-            "voucherNo": 596,
+            "voucherNo": 602,
             "type": "Purchase",
             "amount": 321296,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 603,
+            "type": "Purchase",
+            "amount": 206896,
             "drCr": "Cr"
           }
         ]
@@ -144613,7 +144949,7 @@
       {
         "ledgerName": "SHRI SAI FOOTCARE (FLOREX)",
         "openingBalance": 150031,
-        "closingBalance": 223156,
+        "closingBalance": 303076,
         "entries": [
           {
             "date": "31-Aug-26",
@@ -144663,6 +144999,13 @@
             "type": "Payment",
             "amount": 200000,
             "drCr": "Dr"
+          },
+          {
+            "date": "12-Dec-26",
+            "voucherNo": 578,
+            "type": "Purchase",
+            "amount": 79920,
+            "drCr": "Cr"
           }
         ]
       },
@@ -144696,7 +145039,7 @@
       {
         "ledgerName": "SKIL LIFESTYLE LLP",
         "openingBalance": 0,
-        "closingBalance": 7708,
+        "closingBalance": -8069,
         "entries": [
           {
             "date": "30-Jul-26",
@@ -144881,22 +145224,29 @@
             "drCr": "Cr"
           },
           {
+            "date": "16-Dec-26",
+            "voucherNo": 445,
+            "type": "Journal",
+            "amount": 15777,
+            "drCr": "Dr"
+          },
+          {
             "date": "17-Dec-26",
-            "voucherNo": 581,
+            "voucherNo": 582,
             "type": "Purchase",
             "amount": 18727,
             "drCr": "Cr"
           },
           {
             "date": "17-Dec-26",
-            "voucherNo": 582,
+            "voucherNo": 583,
             "type": "Purchase",
             "amount": 5981,
             "drCr": "Cr"
           },
           {
             "date": "17-Dec-26",
-            "voucherNo": 583,
+            "voucherNo": 584,
             "type": "Purchase",
             "amount": 17948,
             "drCr": "Cr"
@@ -145605,14 +145955,14 @@
           },
           {
             "date": "15-Dec-26",
-            "voucherNo": 578,
+            "voucherNo": 579,
             "type": "Purchase",
             "amount": 142320,
             "drCr": "Cr"
           },
           {
             "date": "26-Dec-26",
-            "voucherNo": 595,
+            "voucherNo": 601,
             "type": "Purchase",
             "amount": 28938,
             "drCr": "Cr"
@@ -151416,7 +151766,7 @@
       {
         "ledgerName": "SHREE GANESH TRADERS, JEYPORE",
         "openingBalance": -117228,
-        "closingBalance": -282516,
+        "closingBalance": -280256,
         "entries": [
           {
             "date": "13-Apr-26",
@@ -151641,6 +151991,20 @@
             "type": "Tax Invoice",
             "amount": 132387,
             "drCr": "Dr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 443,
+            "type": "Journal",
+            "amount": 1007,
+            "drCr": "Cr"
+          },
+          {
+            "date": "28-Dec-26",
+            "voucherNo": 444,
+            "type": "Journal",
+            "amount": 1253,
+            "drCr": "Cr"
           }
         ]
       },
