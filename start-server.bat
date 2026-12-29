@@ -1,41 +1,11 @@
 @echo off
-setlocal EnableDelayedExpansion
+setlocal
 
-REM 1. Locate the real SBE repo folder (even if this .bat was copied to Desktop!)
-set "REPO_DIR=%~dp0"
-if exist "%REPO_DIR%backend\src\server.js" goto :found_repo
-
-for %%P in (
-    "%USERPROFILE%\sbe"
-    "%USERPROFILE%\Desktop\sbe"
-    "%USERPROFILE%\Documents\sbe"
-    "%USERPROFILE%\Downloads\sbe"
-    "C:\sbe"
-    "C:\Projects\sbe"
-    "C:\Projects\all-companies\sbe"
-    "D:\sbe"
-    "D:\Projects\sbe"
-) do (
-    if exist "%%~P\backend\src\server.js" (
-        set "REPO_DIR=%%~P\"
-        goto :found_repo
-    )
-)
-
-echo ===================================================
-echo   Could not find the SBE project folder!
-echo   Please run start-server.bat from inside the SBE folder,
-echo   or create a Desktop SHORTCUT instead of copying the .bat file.
-echo ===================================================
-pause
-exit /b 1
-
-:found_repo
-cd /d "%REPO_DIR%"
+set "SCRIPT_DIR=%~dp0"
+cd /d "%SCRIPT_DIR%"
 
 echo ===================================================
 echo      SBE 1-Click Tally Sync ^& Push
-echo      Folder: %REPO_DIR%
 echo ===================================================
 
 echo.
