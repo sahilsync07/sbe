@@ -6,6 +6,7 @@ import { useAppStore } from '../stores/appStore';
 import { storeToRefs } from 'pinia';
 import { extractColor } from '../utils/colors.js';
 import { getCubixAutoImage } from '../utils/cubixAutoLink.js';
+import { getParagonEekenAutoImage, isEligibleForFutureAutoLink } from '../utils/paragonEekenAutoLink.js';
 import { useGitHubTokenModal, DEFAULT_GITHUB_TOKEN } from './useGitHubTokenModal';
 import { markCloudFailed } from '../utils/cloudStatus.js';
 import {
@@ -482,11 +483,16 @@ export function useStockData(isLocal) {
         }
 
         // Auto-link verified sbe-photos URLs for imageless Cubix articles
+        // and future Paragon/Eeken/Flatlite entries only (older SKUs untouched).
         for (const group of data) {
             if (!group.products || group.groupName === '_META_DATA_') continue;
             for (const p of group.products) {
                 if (!p.imageUrl && p.productName) {
-                    const autoUrl = getCubixAutoImage(p.productName);
+                    const autoUrl =
+                        getCubixAutoImage(p.productName) ||
+                        (isEligibleForFutureAutoLink(p)
+                            ? getParagonEekenAutoImage(p.productName, group.groupName)
+                            : null);
                     if (autoUrl) {
                         p.imageUrl = autoUrl;
                         if (!p.secondaryImageUrl) p.secondaryImageUrl = autoUrl;

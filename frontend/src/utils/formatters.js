@@ -1,5 +1,6 @@
 import { extractColor } from './colors.js';
 import { getCubixAutoImage } from './cubixAutoLink.js';
+import { getParagonEekenAutoImage, isEligibleForFutureAutoLink } from './paragonEekenAutoLink.js';
 
 /**
  * Format product name to title case
@@ -94,7 +95,13 @@ export { getPreferredImageUrl };
  */
 export function getProductImage(product) {
     if (!product) return null;
-    return getPreferredImageUrl(product) || getCubixAutoImage(product.productName);
+    return (
+        getPreferredImageUrl(product) ||
+        getCubixAutoImage(product.productName) ||
+        (isEligibleForFutureAutoLink(product)
+            ? getParagonEekenAutoImage(product.productName, product.groupName || product.brand)
+            : null)
+    );
 }
 
 /**

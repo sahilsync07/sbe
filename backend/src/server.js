@@ -5,6 +5,7 @@ const cors = require("cors");
 const fs = require("fs/promises");
 const path = require("path");
 const { exec } = require("child_process");
+const { getParagonEekenAutoImage } = require("./paragonEekenAutoLink");
 
 const app = express();
 const port = 3000;
@@ -827,6 +828,7 @@ app.post("/api/updateStockData", async (req, res) => {
     // ---- 6. De-duplicate by productName ------------------------------------
     const syncTimestamp = new Date().toISOString();
     let historyEntriesAdded = 0;
+    let autoLinkedCount = 0;
 
     stockData.forEach((group) => {
       // attach saved info to live products + compute history deltas
@@ -866,6 +868,15 @@ app.post("/api/updateStockData", async (req, res) => {
             p.firstSeenAt = syncTimestamp;
             p.lastPurchasedAt = syncTimestamp;
             p.productHistory = [{ date: syncTimestamp, type: "initial", qty: p.quantity }];
+            // Auto-attach verified photo ONLY for brand-new future stock entries (never older SKUs)
+            const autoUrl = getParagonEekenAutoImage(p.productName, group.groupName);
+            if (autoUrl) {
+              p.imageUrl = autoUrl;
+              p.secondaryImageUrl = autoUrl;
+              p.imageUploadedAt = syncTimestamp;
+              p.imageAutoLinked = true;
+              autoLinkedCount++;
+            }
           } else {
             p.firstSeenAt = null;
             p.lastPurchasedAt = null;
@@ -904,6 +915,9 @@ app.post("/api/updateStockData", async (req, res) => {
       });
     });
     console.log(`📊 Product history: ${historyEntriesAdded} changes tracked this sync`);
+    if (autoLinkedCount > 0) {
+      console.log(`🔗 Auto-linked photos for ${autoLinkedCount} new Paragon/Eeken/Flatlite article(s)`);
+    }
 
     // ---- 7. Inject Last Sync Metadata ---------------------------------------
     // Add metadata at the start of the array or as a special entry
